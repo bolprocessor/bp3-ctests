@@ -1,0 +1,8 @@
+// Bol Processor BP3
+// Alphabet file saved as "-al.robot_horse". Date: 2026-11-28 12:00:00
+
+-so.robot_horse
+
+// Gaits and gestures of the galloping horse, defined as time-objects in "-so.robot_horse"
+
+stand walk trot canter gallop jump halt rear neigh swish toss

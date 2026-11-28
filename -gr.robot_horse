@@ -1,0 +1,74 @@
+// Bol Processor BP3
+// Data saved as "-gr.robot_horse". Date: 2026-11-28 17:46:17
+
+-se.robot_horse
+-al.robot_horse
+-so.robot_horse
+-cs.Horse
+-py.horse
+
+
+// A ride for the galloping horse "horse.py" of folder "osc_resources" (line "-py.horse" above), with the output format "Real-time OSC".
+// Click START THE ROBOT to open its window.
+// See https://bolprocessor.org/robot-puppet/ and https://bolprocessor.org/usage-in-robotics/
+
+
+// As in "-gr.robot_objects", the movements are time-objects (sound-objects) of "-so.robot_horse", named in "-al.robot_horse":
+// stand, walk, trot, canter, gallop, jump, halt, rear, neigh, swish, toss.
+// Each prototype contains a Csound score whose lines are movements of the joints (instruments of "-cs.Horse"):
+// "i5 0.000 0.037 261.626 -2.7 12.2 0 ; foreleft" (in "gallop") moves the near front leg (instrument 5) from -2.7 to 12.2 degrees in 37 ms.
+// A stride of walk, trot, canter or gallop starts and ends in the same position, so that strides follow each other without a jerk.
+// The horse window keeps a hoof on the ground (except in the air), and the ground passes under the horse at the speed of the gait (joint "pace").
+// Click a prototype to see its score and properties. The time-setting algorithm adapts each of them:
+
+
+// - "walk", "trot", "canter", "halt", "rear" and "stand" are rescaled freely: they follow the tempo.
+// - "gallop" can be compressed or expanded only between 0.75 and 1.5 times its natural stride (450 ms), as a horse cannot gallop at any speed.
+// - "jump" is never rescaled: a jump takes the time it needs. Its pivot, the point placed on the beat, is the takeoff (250 ms after its beginning),
+// so the horse gathers itself before the beat, as the robot's hands prepared each clap.
+// - "neigh" and "swish" are cyclic and never rescaled: the head shakes and the tail swishes as long as the object lasts, at their own speed.
+// - "toss" can be compressed or expanded between 0.5 and 2 times.
+
+
+// The metronome is 120 beats per minute (a beat of 500 ms). The hoofbeats of each stride make the rhythm of the gait:
+// walk 4 beats (one stride takes 2 beats of the metronome), trot 2 beats, canter 3 beats, gallop 4 beats and a moment in the air.
+
+ORD
+gram#1[1] S --> Start Walk Trot Canter Gallop Jump Slowdown Finale
+
+
+-----
+
+ORD
+
+
+// The horse stands, tosses its head and starts walking, swishing its tail
+
+gram#2[1] Start --> stand _ toss _
+gram#2[2] Walk --> {walk _ walk _ walk _ walk _, - - swish _ _ _ _ _}
+
+
+// Trot, then canter with two tosses of the head
+
+gram#2[3] Trot --> trot trot trot trot trot trot
+gram#2[4] Canter --> {canter canter canter canter canter canter, toss _ - - toss _}
+
+
+// Gallop, then faster: at _tempo(4/3) each stride is compressed to 375 ms (0.83 times), within its limits.
+
+gram#2[5] Gallop --> gallop gallop gallop gallop _tempo(4/3) gallop gallop gallop gallop gallop gallop gallop gallop _tempo(1)
+
+
+// A jump in the middle of the gallop: the takeoff falls on the 4th beat, the landing about 2 beats later
+
+gram#2[6] Jump --> gallop gallop gallop jump _ gallop gallop gallop gallop
+
+
+// Slowing down from gallop to walk, and a halt
+
+gram#2[7] Slowdown --> canter canter trot trot walk _ halt _
+
+
+// The horse rears and neighs, and stands still
+
+gram#2[8] Finale --> {rear _ _, - neigh _} stand _
