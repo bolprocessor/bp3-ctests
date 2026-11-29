@@ -11,6 +11,12 @@
 // See https://bolprocessor.org/robot-puppet/ and https://bolprocessor.org/usage-in-robotics/
 
 
+// SOUNDS: this project is silent. The orchestra named by "-cs.Robot" is "0-default.orc", so in "Real-time OSC"
+// the interface starts no Csound server and the console sends the movements to the puppet only (no "Sounds with real-time Csound" box).
+// To make sounds of the movements, as "-gr.robot_horse" does with "robot_horse.orc", write an orchestra whose numbered instruments
+// are the joints and name it in a copy of "-cs.Robot". See https://bolprocessor.org/robot-puppet/
+
+
 // Each joint of the puppet is an instrument of "-cs.Robot": torso, head, leftarm, leftforearm, rightarm, rightforearm.
 // Its angle (degrees) is a parameter named like the instrument, since the Bol Processor attaches each parameter name
 // to a single instrument: _value(leftarm,90) sets the angle of the left arm.

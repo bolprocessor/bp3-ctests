@@ -13,6 +13,12 @@
 // See https://bolprocessor.org/robot-puppet/ and https://bolprocessor.org/usage-in-robotics/
 
 
+// SOUNDS: this project is silent. The orchestra named by "-cs.Robot" is "0-default.orc", so in "Real-time OSC"
+// the interface starts no Csound server and the console sends the movements to the puppet only (no "Sounds with real-time Csound" box).
+// To make sounds of the movements, as "-gr.robot_horse" does with "robot_horse.orc", write an orchestra whose numbered instruments
+// are the joints and name it in a copy of "-cs.Robot". See https://bolprocessor.org/robot-puppet/
+
+
 // Here the gestures are time-objects (sound-objects) of "-so.robot_objects", named in "-al.robot_objects": armsup, armsdown, clap, wave, waveoff, nod.
 // Each prototype contains a Csound score whose lines are movements of the joints (instruments of "-cs.Robot"):
 // "i5 0 0.5 261.626 0 150 0" moves the right arm (instrument 5) from 0 to 150 degrees in 0.5 s. Click a prototype to see its score and properties.

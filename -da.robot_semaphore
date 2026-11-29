@@ -14,6 +14,12 @@
 // See https://bolprocessor.org/robot-puppet/
 
 
+// SOUNDS: this project is silent. The orchestra named by "-cs.Robot" is "0-default.orc", so in "Real-time OSC"
+// the interface starts no Csound server and the console sends the movements to the puppet only (no "Sounds with real-time Csound" box).
+// To make sounds of the movements, as "-gr.robot_horse" does with "robot_horse.orc", write an orchestra whose numbered instruments
+// are the joints and name it in a copy of "-cs.Robot". See https://bolprocessor.org/robot-puppet/
+
+
 // Each letter is a time-object of "-so.robot_semaphore", named in "-al.robot_semaphore": A to Z, and "space" between words.
 // Its Csound score holds both arms at the angles of the letter, seen by the observer: "i3 0 1 261.626 45 45 0" keeps the left arm at 45 degrees (low) for the whole letter.
 // As the joints of the puppet have a maximum speed, the arms go from one letter to the next as fast as they can, then hold the position.
