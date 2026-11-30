@@ -1,0 +1,19 @@
+// Bol Processor BP3
+// Data saved as "-da.BohlenPierceSong". Date: 2026-11-29 17:48:14
+
+-se.Bohlen-Pierce
+-to.tryScales
+
+
+// A short song in the Bohlen-Pierce scale of "-to.tryScales"
+// 13 steps divide the "tritave" (ratio 3/1) instead of the octave (2/1),
+// so C5 is a tritave (an octave and a fifth) above C4.
+// The melody uses the 9 notes of the Lambda mode: C D E F G H J A B
+// Chords are the 3:5:7 triad of the scale (e.g. C G A) and its parts.
+// Needs a MIDI device accepting pitchbend, or Csound (see -da.tryBohlen-Pierce)
+
+[Melody alone] 
+_scale(Bohlen-Pierce,0) _tempo(3/2) C4 E4 G4 _ F4 E4 D4 C4 E4 G4 A4 _ J4 H4 G4 _ A4 B4 C5 _ B4 A4 G4 E4 F4 E4 D4 B3 C4 _ _ _
+
+[Melody over a bass of 3:5:7 dyads: C-G, E-J, F-H, then C-G-A] 
+_scale(Bohlen-Pierce,0) _tempo(3/2) {_vel(80) C4 E4 G4 _ F4 E4 D4 C4 E4 G4 A4 _ J4 H4 G4 _ A4 B4 C5 _ B4 A4 G4 E4 F4 E4 D4 B3 C4 _ _ _, _vel(55) C3 _ _ _ E3 _ _ _ C3 _ _ _ F3 _ _ _ E3 _ _ _ C3 _ _ _ F3 _ _ _ C3 _ _ _, _vel(50) G3 _ _ _ J3 _ _ _ A3 _ _ _ H3 _ _ _ A3 _ _ _ G3 _ _ _ H3 _ _ _ {G3 _ _ _, A3 _ _ _}}

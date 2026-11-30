@@ -1,0 +1,191 @@
+// Bol Processor BP3
+// Data saved as "-gr.Peterson_style_piano". Date: 2026-11-30 10:00:23
+
+// This grammar was entirely created by the AI agent on 30 November 2026
+// It took inspiration from a real performance transcribed in -da.Watch_What_Happens_by_Oscar_Peterson
+// Right hand on MIDI channel 1, left hand on channel 2, as in the imported score.
+// Form: rubato intro (4 bars), three choruses AABA of 32 bars in F major, ending. About 3 minutes at 132 beats per minute.
+// Chorus 1: the 'head', with block chords in the right hand and light left-hand shells.
+// Chorus 2: bebop solo in swung eighths, with walking bass and rootless chords in the left hand.
+// Chorus 3: 'shout' chorus with octaves, tremolos, fast runs and stride left hand.
+// Every half bar picks a right-hand and a left-hand pattern at random, so each production is different
+// (set 'Seed for randomization' to 0 in the settings for a new piece at each production).
+// Patterns are written for a chord on C and transposed to each chord with _transpose().
+// Swing: a beat 'X _ Y' is a long-short pair (2/3 + 1/3 of a beat).
+
+
+-se.Peterson_style_piano
+
+ORD
+
+
+// Form
+
+gram#1[1] S --> _rndtime(15) _rndvel(8) {_tempo(3/4) Intro} Chorus1 Chorus2 Chorus3 Ending
+
+
+// Intro, rubato: | Gm7 | C7 | Db7 | C7 |
+
+gram#1[2] Intro --> {_transpose(-5) IMin} IDom {_transpose(1) IDom} IDom
+gram#1[3] Chorus1 --> SectionA1 SectionA1 Bridge1 SectionA1
+gram#1[4] Chorus2 --> SectionA2 SectionA2 Bridge2 SectionA2
+gram#1[5] Chorus3 --> SectionA3 SectionA3 Bridge3 SectionA3
+
+
+// A sections: | Fmaj7 | Gbmaj7 | Am7 D7 | Gm7 C7 | Am7 Ab7 | Gm7 C7 | Fmaj7 D7 | Gm7 C7 |
+
+gram#1[6] SectionA1 --> {_transpose(5) Maj1 Maj1} {_transpose(-6) Maj1 Maj1} {_transpose(-3) Min1} {_transpose(2) Dom1} {_transpose(-5) Min1} {_transpose(0) Dom1} {_transpose(-3) Min1} {_transpose(-4) Dom1} {_transpose(-5) Min1} {_transpose(0) Dom1} {_transpose(5) Maj1} {_transpose(2) Dom1} {_transpose(-5) Min1} {_transpose(0) Dom1}
+gram#1[7] SectionA2 --> {_transpose(5) Maj2 Maj2} {_transpose(-6) Maj2 Maj2} {_transpose(-3) Min2} {_transpose(2) Dom2} {_transpose(-5) Min2} {_transpose(0) Dom2} {_transpose(-3) Min2} {_transpose(-4) Dom2} {_transpose(-5) Min2} {_transpose(0) Dom2} {_transpose(5) Maj2} {_transpose(2) Dom2} {_transpose(-5) Min2} {_transpose(0) Dom2}
+gram#1[8] SectionA3 --> {_transpose(5) Maj3 Maj3} {_transpose(-6) Maj3 Maj3} {_transpose(-3) Min3} {_transpose(2) Dom3} {_transpose(-5) Min3} {_transpose(0) Dom3} {_transpose(-3) Min3} {_transpose(-4) Dom3} {_transpose(-5) Min3} {_transpose(0) Dom3} {_transpose(5) Maj3} {_transpose(2) Dom3} {_transpose(-5) Min3} {_transpose(0) Dom3}
+
+
+// B sections (bridge): | Cm7 F7 | Bbmaj7 | Ebm7 Ab7 | Dbmaj7 | Gm7 C7 | Am7 D7 | Gm7 | Db7 C7 |
+
+gram#1[9] Bridge1 --> {_transpose(0) Min1} {_transpose(5) Dom1} {_transpose(-2) Maj1 Maj1} {_transpose(3) Min1} {_transpose(-4) Dom1} {_transpose(1) Maj1 Maj1} {_transpose(-5) Min1} {_transpose(0) Dom1} {_transpose(-3) Min1} {_transpose(2) Dom1} {_transpose(-5) Min1 Min1} {_transpose(1) Dom1} {_transpose(0) Dom1}
+gram#1[10] Bridge2 --> {_transpose(0) Min2} {_transpose(5) Dom2} {_transpose(-2) Maj2 Maj2} {_transpose(3) Min2} {_transpose(-4) Dom2} {_transpose(1) Maj2 Maj2} {_transpose(-5) Min2} {_transpose(0) Dom2} {_transpose(-3) Min2} {_transpose(2) Dom2} {_transpose(-5) Min2 Min2} {_transpose(1) Dom2} {_transpose(0) Dom2}
+gram#1[11] Bridge3 --> {_transpose(0) Min3} {_transpose(5) Dom3} {_transpose(-2) Maj3 Maj3} {_transpose(3) Min3} {_transpose(-4) Dom3} {_transpose(1) Maj3 Maj3} {_transpose(-5) Min3} {_transpose(0) Dom3} {_transpose(-3) Min3} {_transpose(2) Dom3} {_transpose(-5) Min3 Min3} {_transpose(1) Dom3} {_transpose(0) Dom3}
+
+
+// Ending: | Gm7 C7 | Db7 | C7 | F6/9 (slower) |
+
+gram#1[12] Ending --> {_transpose(-5) Min3} Dom3 {_transpose(1) Dom3 Dom3} Dom3 Dom3 {_tempo(2/3) Final}
+gram#1[13] Final --> {6, _chan(1) _vel(84) {2, F4 A4 C5 D5 E5 G5 A5 C6 D6 E6 G6 A6} {4, A6, E6, D6, A5, G5}, _chan(2) _vel(70) {6, F1, F2, C3, A3, E4}}
+
+
+-------------------
+
+ORD
+
+
+// Half-bar cells (2 beats): right hand on channel 1, left hand on channel 2. Velocities set the dynamics of each chorus.
+
+gram#2[1] Maj1 --> {2, _chan(1) _vel(68) RMaj1, _chan(2) _vel(54) LMaj1}
+gram#2[2] Min1 --> {2, _chan(1) _vel(68) RMin1, _chan(2) _vel(54) LMin1}
+gram#2[3] Dom1 --> {2, _chan(1) _vel(68) RDom1, _chan(2) _vel(54) LDom1}
+gram#2[4] Maj2 --> {2, _chan(1) _vel(76) RMaj2, _chan(2) _vel(60) LMaj2}
+gram#2[5] Min2 --> {2, _chan(1) _vel(76) RMin2, _chan(2) _vel(60) LMin2}
+gram#2[6] Dom2 --> {2, _chan(1) _vel(76) RDom2, _chan(2) _vel(60) LDom2}
+gram#2[7] Maj3 --> {2, _chan(1) _vel(92) RMaj3, _chan(2) _vel(74) LMaj3}
+gram#2[8] Min3 --> {2, _chan(1) _vel(92) RMin3, _chan(2) _vel(74) LMin3}
+gram#2[9] Dom3 --> {2, _chan(1) _vel(92) RDom3, _chan(2) _vel(74) LDom3}
+
+
+// Intro cells (4 beats)
+
+gram#2[10] IMin --> {4, _chan(1) _vel(62) IRMin, _chan(2) _vel(52) ILMin}
+gram#2[11] IDom --> {4, _chan(1) _vel(62) IRDom, _chan(2) _vel(52) ILDom}
+
+
+-------------------
+
+RND
+
+
+// Patterns, all written on a chord of C. Each occurrence of a variable gets its own random choice.
+// Chorus 1 (head): block chords / shells
+
+gram#3[1] RMaj1 --> {E5 _ D5 . _ _ C5, B4 _ A4 . _ _ G4, G4 _ E4 . _ _ E4, E4 _ D4 . _ _ C4}
+gram#3[2] RMaj1 --> {G5 _ _ . _ - E5, D5 _ _ . _ - B4, B4 _ _ . _ - G4, G4 _ _ . _ - E4}
+gram#3[3] RMaj1 --> {2, A5, E5, D5, B4}
+gram#3[4] RMaj1 --> {G5 _ E5 . D5 _ C5, G4 _ E4 . D4 _ C4}
+gram#3[5] RMaj1 --> - - {E5,B4,G4} . - - {D5,A4,E4}
+gram#3[6] RMin1 --> {Eb5 _ D5 . _ _ C5, Bb4 _ Bb4 . _ _ G4, G4 _ F4 . _ _ Eb4, Eb4 _ D4 . _ _ C4}
+gram#3[7] RMin1 --> {F5 _ _ . _ - Eb5, D5 _ _ . _ - Bb4, Bb4 _ _ . _ - G4, F4 _ _ . _ - Eb4}
+gram#3[8] RMin1 --> {2, G5, D5, Bb4, F4}
+gram#3[9] RMin1 --> {Bb5 _ G5 . F5 _ Eb5, Bb4 _ G4 . F4 _ Eb4}
+gram#3[10] RMin1 --> - - {Eb5,Bb4,G4} . - - {D5,Bb4,F4}
+gram#3[11] RDom1 --> {A5 _ Ab5 . _ _ G5, E5 _ E5 . _ _ E5, Bb4 _ Bb4 . _ _ Bb4, A4 _ Ab4 . _ _ G4}
+gram#3[12] RDom1 --> {Eb5 _ _ . _ - Db5, Bb4 _ _ . _ - Ab4, E4 _ _ . _ - E4, Eb4 _ _ . _ - Db4}
+gram#3[13] RDom1 --> {2, A5, D5, Bb4, E4}
+gram#3[14] RDom1 --> {Db6 _ Bb5 . A5 _ G5, Db5 _ Bb4 . A4 _ G4}
+gram#3[15] RDom1 --> - - {E5,Bb4,A4} . - - {Eb5,Bb4,E4}
+gram#3[16] LMaj1 --> {2, C3, G3, B3}
+gram#3[17] LMaj1 --> C3 _ _ . - - {E3,B3}
+gram#3[18] LMaj1 --> C3 . {E3,B3}
+gram#3[19] LMin1 --> {2, C3, G3, Bb3}
+gram#3[20] LMin1 --> C3 _ _ . - - {Eb3,Bb3}
+gram#3[21] LMin1 --> C3 . {Eb3,Bb3}
+gram#3[22] LDom1 --> {2, C3, Bb3, E4}
+gram#3[23] LDom1 --> C3 _ _ . - - {E3,Bb3}
+gram#3[24] LDom1 --> C3 . {E3,Bb3}
+
+
+// Chorus 2 (solo): bebop lines / walking bass and rootless chords
+
+gram#3[25] RMaj2 --> E5 _ G5 . B5 _ D6
+gram#3[26] RMaj2 --> D6 _ C6 . B5 _ G5
+gram#3[27] RMaj2 --> A5 _ G5 . E5 _ D5
+gram#3[28] RMaj2 --> C5 _ D5 . E5 _ G5
+gram#3[29] RMaj2 --> B4 C5 D5 . E5 G5 B5
+gram#3[30] RMaj2 --> D5 _ B4 . C5 - -
+gram#3[31] RMaj2 --> {2, G5 E5 D5 C5 B4 A4 G4 E4}
+gram#3[32] RMaj2 --> - - E5 . G5 _ A5
+gram#3[33] RMin2 --> Eb5 _ G5 . Bb5 _ D6
+gram#3[34] RMin2 --> D6 _ C6 . Bb5 _ G5
+gram#3[35] RMin2 --> F5 _ Eb5 . D5 _ C5
+gram#3[36] RMin2 --> C5 _ D5 . Eb5 _ F5
+gram#3[37] RMin2 --> G4 Bb4 D5 . F5 Eb5 D5
+gram#3[38] RMin2 --> {2, Bb5 G5 F5 Eb5 D5 C5 Bb4 G4}
+gram#3[39] RMin2 --> - - G5 . F5 _ Eb5
+gram#3[40] RDom2 --> E5 _ G5 . Bb5 _ Db6
+gram#3[41] RDom2 --> D6 _ Db6 . Bb5 _ A5
+gram#3[42] RDom2 --> A5 _ Ab5 . G5 _ E5
+gram#3[43] RDom2 --> Eb5 E5 G5 . Bb5 A5 Ab5
+gram#3[44] RDom2 --> {2, Bb5 A5 Ab5 G5 E5 D5 Db5 Bb4}
+gram#3[45] RDom2 --> G5 _ F5 . E5 _ Db5
+gram#3[46] RDom2 --> - - Ab5 . G5 _ E5
+gram#3[47] LMaj2 --> {2, C2 G2, - - {E3,A3,D4} . -}
+gram#3[48] LMaj2 --> {2, C2 E2, {E3,G3,B3,D4} . - - {E3,A3,D4}}
+gram#3[49] LMaj2 --> {2, C2 B1, - . - - {E3,G3,B3}}
+gram#3[50] LMin2 --> {2, C2 G2, - - {Eb3,G3,Bb3,D4} . -}
+gram#3[51] LMin2 --> {2, C2 Eb2, {Eb3,F3,Bb3} . - - {Eb3,G3,Bb3,D4}}
+gram#3[52] LMin2 --> {2, C2 Bb1, - . - - {Eb3,G3,Bb3}}
+gram#3[53] LDom2 --> {2, C2 G2, - - {E3,A3,Bb3,D4} . -}
+gram#3[54] LDom2 --> {2, C2 E2, {E3,A3,Bb3,D4} . - - {E3,Ab3,Bb3,Eb4}}
+gram#3[55] LDom2 --> {2, C2 Db2, - . - - {E3,Ab3,Bb3,Eb4}}
+
+
+// Chorus 3 (shout): octaves, runs, tremolos / stride
+
+gram#3[56] RMaj3 --> {E6 _ D6 . B5 _ G5, E5 _ D5 . B4 _ G4}
+gram#3[57] RMaj3 --> {2, C5 D5 E5 G5 A5 B5 D6 E6}
+gram#3[58] RMaj3 --> {2, {E5,G5} B5 {E5,G5} B5 {E5,G5} B5 {E5,G5} B5}
+gram#3[59] RMaj3 --> {G5,E5,B4} - {G5,E5,B4} . - - {A5,E5,C5}
+gram#3[60] RMaj3 --> {B5,G5,E5} {A5,E5,C5} {G5,D5,B4} . {E5,B4,G4} - -
+gram#3[61] RMaj3 --> Eb5 E5 G5 . A5 _ G5
+gram#3[62] RMin3 --> {Eb6 _ D6 . Bb5 _ G5, Eb5 _ D5 . Bb4 _ G4}
+gram#3[63] RMin3 --> {2, C5 D5 Eb5 G5 Bb5 C6 D6 Eb6}
+gram#3[64] RMin3 --> {2, {Eb5,G5} Bb5 {Eb5,G5} Bb5 {Eb5,G5} Bb5 {Eb5,G5} Bb5}
+gram#3[65] RMin3 --> {G5,Eb5,Bb4} - {G5,Eb5,Bb4} . - - {F5,D5,Bb4}
+gram#3[66] RMin3 --> {Bb5,F5,D5} {G5,Eb5,Bb4} {F5,D5,Bb4} . {Eb5,Bb4,G4} - -
+gram#3[67] RMin3 --> Gb5 F5 Eb5 . C5 _ Bb4
+gram#3[68] RDom3 --> {Db6 _ Bb5 . A5 _ G5, Db5 _ Bb4 . A4 _ G4}
+gram#3[69] RDom3 --> {2, Bb5 A5 Ab5 G5 Gb5 F5 E5 Eb5}
+gram#3[70] RDom3 --> {2, {E5,Bb5} D6 {E5,Bb5} D6 {E5,Bb5} D6 {E5,Bb5} D6}
+gram#3[71] RDom3 --> {A5,E5,Bb4} - {A5,E5,Bb4} . - - {Ab5,Eb5,Bb4}
+gram#3[72] RDom3 --> Eb5 E5 G5 . Bb5 _ A5
+gram#3[73] RDom3 --> {2, Db5 E5 G5 Bb5 Db6 E6 G6 Bb6}
+gram#3[74] LMaj3 --> C2 . {E3,G3,B3}
+gram#3[75] LMaj3 --> {C2,C3} . {E3,A3,D4}
+gram#3[76] LMaj3 --> G1 . {E3,G3,B3}
+gram#3[77] LMaj3 --> {C2,E3} . {G3,B3,D4}
+gram#3[78] LMin3 --> C2 . {Eb3,G3,Bb3}
+gram#3[79] LMin3 --> {C2,C3} . {Eb3,F3,Bb3}
+gram#3[80] LMin3 --> G1 . {Eb3,G3,Bb3}
+gram#3[81] LMin3 --> {C2,Eb3} . {G3,Bb3,D4}
+gram#3[82] LDom3 --> C2 . {E3,Bb3,D4}
+gram#3[83] LDom3 --> {C2,C3} . {E3,A3,Bb3}
+gram#3[84] LDom3 --> G1 . {E3,Bb3,D4}
+gram#3[85] LDom3 --> {C2,E3} . {Bb3,D4}
+
+
+// Intro: arpeggios and held chords
+
+gram#3[86] IRMin --> {4, 1 {1, Eb4 G4 Bb4 D5} {1, Eb5 G5 Bb5 D6} {F6,D6,Bb5}}
+gram#3[87] IRMin --> {4, {3, D6, Bb5, G5, Eb5} {1, F6 D6 Bb5 G5 F5 D5}}
+gram#3[88] IRDom --> {4, 1 {1, E4 A4 Bb4 D5} {1, E5 A5 Bb5 D6} {E6,D6,A5}}
+gram#3[89] IRDom --> {4, {3, Ab5, Eb5, Bb4, E4} {1, Db6 Bb5 Ab5 E5 Db5 Bb4}}
+gram#3[90] ILMin --> {4, C2, G2, Eb3}
+gram#3[91] ILMin --> {4, C3, Bb3}
+gram#3[92] ILDom --> {4, C2, Bb2, E3}
+gram#3[93] ILDom --> {4, C2, E3, Bb3}
