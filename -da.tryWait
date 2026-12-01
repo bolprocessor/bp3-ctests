@@ -1,8 +1,9 @@
 // Bol Processor BP3
-// Data saved as "-da.tryWait". Date: 2026-11-26 15:32:18
+// Data saved as "-da.tryWait". Date: 2026-12-01 13:34:15
 
 -se.tryWait
 -to.tryWait
+
 
 
 // These items are used for checking the control by MIDI input/output (e.g. a MIDI keyboard)
