@@ -1,0 +1,33 @@
+// Bol Processor BP3
+// Data saved as "-da.VisserWaves_nested". Date: 2026-12-02 18:46:12
+
+// Transcribed from the MIDI file "Visser.Waves.mid" (produced by -gr.Visser.Waves) by the AI agent (skill bp-transcribe), phrases method.
+// Settings: quantization 10 ms, metronome 60 (tempos are in the score).
+
+
+-se.VisserWaves_nested
+
+_tempo(4/5) {5, _legato(100) _vel(50) C3 F#3 {3, C#4 G4 {3, D4 G#4 G3 C#5} _vel(60) F#3 C5} F1 B3} 1
+{5, _legato(100) _vel(50) C3 F#3 {3, C#4 G4 {3, D4 G#4 G3 C#5} _vel(60) F#3 C5} F1 B3}
+{5, _legato(100) _vel(60) D3 G#3 {3, D#4 A4 {3, E4 {3, F5 B5 A#4 E6} A#4 A3 D#5} G#3 D5} G1 C#4} 1/2
+{5, _legato(100) _vel(50) B4 F2 {3, C6 F#4 {3, C#6 G4 G#5 D5} _vel(60) G5 C#5} F#4 C4}
+{5, _legato(100) {3, {3, _vel(60) B4 A#3 E5 F4 {3, B4 F6 F#5 C6}} _vel(60) A3 D#5 E4 A#4} _vel(60) G#1 D4 D#3 A3}
+{5, _legato(100) _vel(60) C#2 G2 {5, D3 {5, D#3 A3 G#2 D4} G#3 {5, D#3 {5, E4 {5, F4 B4 A#3 E5} A#4 A3 D#5} A3 G#2 D4} G2 C#4} F#3 C3} 1/4
+{5, _legato(100) _vel(50) B2 F3 {3, C4 F#4 {3, C#4 G4 F#3 C5} _vel(60) F3 B4} E1 A#3}
+{9, _legato(100) _vel(50) D3 G#3 {9, D#4 {5, _vel(60) E4 A#4 A3 D#5} A4 {9, E4 {5, F5 {5, _vel(60) F#5 C6 B4 F6} B5 A#4 E6} A#4 A3 {18, F3 B3 {3, F#4 C5 {3, G4 C#5 C4 F#5} B3 F5} A#1 E4} D#5} _vel(60) G#3 D5} G1 C#4}
+{5, _legato(100) _vel(50) A#3 E1 {3, B4 F3 {3, C5 F#3 G4 C#4} _vel(60) F#4 C4} F3 B2}
+{9, _legato(100) {8, _vel(50) G#0 D3 D#2 A2} {9, _vel(50) A#2 {18, B0 F3 F#2 C3 {3, C3 F#4 G3 C#4 {3, G4 G#3 D4 C#3}}} E4 F3 {5, B3 F5 F#4 {5, _vel(60) F#5 G4 C#5 C4} C5} B3} _vel(50) A2 D#4 E3 {5, _vel(60) E4 F3 B3 A#2} _vel(60) A#3} 1
+{5, _legato(100) _vel(50) C3 F#3 {3, C#4 G4 {3, D4 G#4 G3 C#5} _vel(60) F#3 C5} F1 B3}
+{5, _legato(100) _vel(50) C5 F#4 {3, B3 F3 {3, A#3 E3 F4 B2} _vel(60) F#4 C3} G6 C#4} 1/2
+{2, _legato(100) _vel(40) {A#4,F6} {B3,E4}} 1/2
+{2, _legato(100) _vel(40) {G#4,D#6} {A3,D4}} 1/4
+{15, _legato(100) _vel(60) D3 G#3 {15, D#4 {5, E4 A#4 A3 D#5} A4 {15, E4 {3, F5 B5 A#4 E6} A#4 A3 {30, F3 B3 {23, F#2 C3 B1 F3 F#2 C3 B1 F3} {7, G2 C#3 C1 F#3} {3, F#4 C5 {3, G4 C#5 C4 F#5} B3 F5} A#1 E4} D#5} G#3 D5} G1 C#4}
+{15, _legato(100) _vel(60) A4 D#4 {15, G#3 {5, G3 C#3 D4 G#2} D3 {15, G3 {3, F#2 C2 C#3 G1} C#3 D4 {30, F#4 C4 {23, F5 B4 C6 F#4 F5 B4 C6 F#4} {7, E5 A#4 B6 F4} {3, F3 B2 {3, E3 A#2 B3 F2} C4 F#2} C#6 G3} G#2} D#4 A2} E6 A#3}
+{5, _legato(100) _vel(50) C5 F#4 {3, B3 F3 {3, A#3 E3 F4 B2} _vel(60) F#4 C3} G6 C#4} 1/2
+{2, _legato(100) _vel(40) {A#4,F6} {B3,E4}} 1/2
+{2, _legato(100) _vel(40) {G#4,D#6} {A3,D4}} 1
+{6, _legato(100) _vel(50) D3 G#3 {5, _vel(60) D#4 A4 {5, E4 A#4 {5, F4 B4 A#3 E5} A3 D#5} G#2 D5} _vel(60) G1 C#4} 1
+{6, _legato(100) _vel(50) D3 G#3 {5, _vel(60) D#4 A4 {5, E4 A#4 {5, F4 B4 A#3 E5} A3 D#5} G#2 D5} _vel(60) G1 C#4}
+{2, _legato(100) {3, F1 B3}} 1
+{2, _legato(100) _vel(50) F1 B3} 2
+{7511/625, _vel(40) F1}

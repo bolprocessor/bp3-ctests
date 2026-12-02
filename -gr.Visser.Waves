@@ -1,5 +1,5 @@
 // Bol Processor BP3
-// Data saved as "-gr.Visser.Waves". Date: 2026-11-27 19:16:47
+// Data saved as "-gr.Visser.Waves". Date: 2026-12-02 17:11:19
 
 -se.Visser.Waves
 -tb.onebeat
@@ -88,7 +88,8 @@ Received: 9/09/98 17:15
 From: hvisser, hvisser@wxs.nl
 
 Again a 'serious' piece for piano solo. It is build on the idea of
-imbedding: {5, A B {3, A B {2, A B C D} C D} C D}.
+imbedding: {5, A B {3, A B {3, A B C D} C D} C D}.
+[The inner pattern had been described as {2, A B C D} by the author, but we fixed it in December 2026] 
 You can get very rubato-rhythms at this way. The title is (until now)
 'waves' (of the sea). It s a bit an 'impression', in the sense of a
 reference to the music of Debussy.
