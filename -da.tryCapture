@@ -4,6 +4,7 @@
 -to.tryMPE
 
 // Explanations on the page https://bolprocessor.org/capture-midi-input/
+// After a capture, TRANSCRIBE TO POLYMETRIC NOTATION (below ANALYSE CAPTURED MIDI DATA) adds its transcription on top of this data
 
 // We use quantization = 100 ms to simplify timings in the capture
 // Don't forget to set the input filter to treat+pass NoteOn/NoteOff
