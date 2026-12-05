@@ -1,5 +1,5 @@
 {
-    "header": "\/\/ Bol Processor BP3\n\/\/ Settings file saved as '-se.koto3'. Date: 2026-11-10 09:35:43 9NovGMT",
+    "header": "\/\/ Bol Processor BP3\n\/\/ Settings file saved as '-se.koto3'. Date: 2026-12-05 11:47:58 11DecGMT",
     "Quantization": {
         "name": "Quantization",
         "value": "10",
@@ -156,6 +156,12 @@
         "unit": "",
         "boolean": "0"
     },
+    "StartFromOne": {
+        "name": "Number beats from\u00a01",
+        "value": "0",
+        "unit": "in the graphics (otherwise from 0)",
+        "boolean": "1"
+    },
     "DisplayProduce": {
         "name": "Display production",
         "value": "0",
@@ -172,6 +178,12 @@
         "name": "Split |variables|",
         "value": "0",
         "unit": "",
+        "boolean": "1"
+    },
+    "ExpandExpressions": {
+        "name": "Expand expressions",
+        "value": "0",
+        "unit": "in Bol Processor score output (may be very long)",
         "boolean": "1"
     },
     "SplitLines": {
@@ -266,13 +278,13 @@
     },
     "ComputeWhilePlay": {
         "name": "Compute while playing",
-        "value": "1",
+        "value": "0",
         "unit": "true by default",
         "boolean": "1"
     },
     "AdvanceTime": {
         "name": "Max advance time",
-        "value": "10.5",
+        "value": "2",
         "unit": "seconds (if not compute while playing)",
         "boolean": "0"
     },
@@ -340,12 +352,6 @@
         "name": "Time setting step",
         "value": "0",
         "unit": "(not implemented)",
-        "boolean": "1"
-    },
-    "IgnoreFields": {
-        "name": "Ignore field separators",
-        "value": "0",
-        "unit": "Unchecked by default, not advised",
         "boolean": "1"
     },
     "TraceZouleb": {
@@ -484,6 +490,12 @@
         "name": "Trace item #",
         "value": "0",
         "unit": "(0 for none)",
+        "boolean": "0"
+    },
+    "MaxOutputFileSize": {
+        "name": "Max output file size",
+        "value": "500",
+        "unit": "MB (deft 500, at least 1). Work stops when a MIDI file, Csound score, event list, data or trace file reaches this size",
         "boolean": "0"
     },
     "UrlToPush": {
