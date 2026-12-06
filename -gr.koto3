@@ -1,16 +1,23 @@
 // Bol Processor BP3
-// Data saved as "-gr.koto3". Date: 2026-12-06 09:33:43
+// Grammar saved as "-gr.koto3". Date: 2026-12-06 14:36:48
 
 // File “-gr.koto3”
 // A sort of unidimensional cellular automaton producing a
 // sort of "Turkish music"!
 
 
-// To get the real sound you would need a D50 or D550 synth.
-// Use sound patch C-36 "Koto" on the PN-D50-O2 memory card
+// "Koto" selects the koto sound (program 108) of a General MIDI synthesizer.
+// It is defined in the glossary "-gl.GeneralMIDI".
+// The piece was first played with sound patch C-36 "Koto"
+// of a Roland D50 or D550 synthesizer (memory card PN-D50-O2).
 
 
-// You may use a MIDI keyboard to control BP2 on channel 15.
+// In real-time MIDI, you may use a MIDI keyboard on channel 15 to control BP3,
+// following the interaction file "-in.abc1": e.g. controller #0 sets K9,
+// the weight of rule gram#1[2] , and key F5 stops the performance.
+
+
+// More comments: https://bolprocessor.org/interactive-improvisation/
 
 INIT:
 Set parameter K9 = 100
@@ -21,10 +28,11 @@ Set parameter K9 = 100
 -al.abc1
 -so.abc1
 -se.koto3
+-gl.GeneralMIDI
 
 RND
-gram#1[1] <100> S --> _vel(127) _volume(40) X X X X Y X X X X Y X X X X
-gram#1[2] <K9> X --> a [Weight is controlled by K9, see Interaction]
+gram#1[1] <100> S --> Koto _vel(127) _volume(40) X X X X Y X X X X Y X X X X
+gram#1[2] <K9> X --> a [Weight is controlled by K9, see Interaction] 
 gram#1[3] X --> b
 
 
@@ -32,8 +40,8 @@ gram#1[3] X --> b
 
 SUB
 gram#2[1] Y --> Y
-gram#2[2] #? ?1 --> #? ?1 [Keep leftmost symbol]
-gram#2[3] ?1 #? --> ?1 #? [Keep rightmost symbol]
+gram#2[2] #? ?1 --> #? ?1 [Keep leftmost symbol] 
+gram#2[3] ?1 #? --> ?1 #? [Keep rightmost symbol] 
 gram#2[4] } --> }
 gram#2[5] , --> ,
 gram#2[6] <5> a --> a
@@ -55,7 +63,7 @@ gram#2[17] <K9> ?1 ?1 --> ?1
 RND
 gram#3[1] <40> Y --> <<f>>
 gram#3[2] <50> Y --> <<chik>>
-gram#3[3] <1-1> ? #? --> ? Silence _script(MIDI send Continue) #? [Apply only once.]
+gram#3[3] <1-1> ? #? --> ? Silence _script(MIDI send Continue) #? [Apply only once.] 
 gram#3[4] <8> Silence --> - - -
 gram#3[5] <8> Silence --> - -
 
