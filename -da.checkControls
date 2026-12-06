@@ -135,30 +135,30 @@ Cello -- _pitchrange(200) _pitchbend(-50) _pitchstep re4 re4 re4 re4 re4 re4 _pi
 
 Cello -- _chan(1) _pitchrange(200) _switchon(64,1) _pitchbend(+200) _pitchstep re4 ------- _pitchbend(-200) _switchoff(64,1)
 
-i1 1.000 0.333 9.02 90.000 90.000 0.000 200.000 200.000 0.000 ; re4 -> + 200 to + 200 cents
+i1 0.666 0.334 9.02 90.000 90.000 0.000 200.000 200.000 0.000 ; re4 -> + 200 to + 200 cents
 
 
 // #20 A simple continuous portamento
 
 Cello -- _pitchrange(200) _pitchcont _pitchbend(+200) re4_ _ _ _ _ _ _ _pitchbend(-200)
 
-i1 1.000 2.666 9.02 90.000 90.000 0.000 200.000 -200.000 0.000 ; re4 -> + 200 to -200 cents
+i1 0.666 2.667 9.02 90.000 90.000 0.000 200.000 -200.000 0.000 ; re4 -> + 200 to -200 cents
 
 
 // #21 Continuous portamento down and up. Csound creates a 'f101' table to produce it.
 
 Cello -- _pitchrange(200) _pitchcont _pitchbend(+200) re4 _ _ _ _ _ _ _ _pitchbend(-200) _ _ _ _ _ _ _ _ _ _ _pitchbend(+160) _ _ _ _ _ _ _pitchbend(-200) _ _ _pitchbend(0) _ _ _ _
 
-f101 1.000 256 -7 200.000 68 -200.000 86 160.020 51 -200.000 17 0.000 34 0.000
-i1 1.000 10.000 9.02 90.000 90.000 0.000 200.000 0.000 101.000 ; re4 -> + 200 to 0 cents
+f101 0.666 256 -7 200.000 68 -200.000 86 160.020 51 -200.000 17 0.000 34 0.000
+i1 0.666 10.000 9.02 90.000 90.000 0.000 200.000 0.000 101.000 ; re4 -> + 200 to 0 cents
 
 
 // #22 Same portamento, faster.
 
 Cello -- /4 _pitchrange(200) _pitchcont _pitchbend(+200) re4 _ _ _ _ _ _ _ _pitchbend(-200) _ _ _ _ _ _ _ _ _ _ _pitchbend(+160) _ _ _ _ _ _ _pitchbend(-200) _ _ _pitchbend(0) _ _ _ _
 
-f101 1.000 256 -7 200.000 68 -200.000 86 160.020 51 -200.000 17 0.000 34 0.000
-i1 1.000 2.500 9.02 90.000 90.000 0.000 200.000 0.000 101.000 ; re4 -> + 200 to 0 cents
+f101 0.666 256 -7 200.000 68 -200.000 86 160.020 51 -200.000 17 0.000 34 0.000
+i1 0.666 2.500 9.02 90.000 90.000 0.000 200.000 0.000 101.000 ; re4 -> + 200 to 0 cents
 
 
 // #23 Same portamento played twice and very fast. The limitation for obtaining accuracy is only the sampling period of the pitch bender (default 50 samples per second).
@@ -167,8 +167,8 @@ i1 1.000 2.500 9.02 90.000 90.000 0.000 200.000 0.000 101.000 ; re4 -> + 200 to 
 
 Cello /32 _pitchrange(200) _pitchcont _pitchrate(60) _pitchbend(+200) re4 _ _ _ _ _ _ _ _pitchbend(-200) _ _ _ _ _ _ _ _ _ _ _pitchbend(+160) _ _ _ _ _ _ _pitchbend(-200) _ _ _pitchbend(0) _ _ _ _pitchbend(+200) _ _ _ _ _ _ _ _pitchbend(-200) _ _ _ _ _ _ _ _ _ _ _pitchbend(+160) _ _ _ _ _ _ _pitchbend(-200) _ _ _pitchbend(0) _ _ _
 
-f101 0.347 512 -7 200.000 72 -200.000 90 160.020 54 -200.000 18 0.000 26 200.000 63 -200.000 90 160.020 54 -200.000 18 0.000 27 0.000
-i1 0.347 0.601 9.02 90.000 90.000 0.000 200.000 0.000 101.000 ; re4 -> + 200 to 0 cents
+f101 0.010 512 -7 200.000 72 -200.000 90 160.020 54 -200.000 18 0.000 26 200.000 63 -200.000 90 160.020 54 -200.000 18 0.000 27 0.000
+i1 0.010 0.604 9.02 90.000 90.000 0.000 200.000 0.000 101.000 ; re4 -> + 200 to 0 cents
 
 
 // #24 Portamento on multichannel item
@@ -215,14 +215,14 @@ TheBlueNoteJazz -- _chan(4) _pitchrange(200) _pitchbend(-200) _pitchcont do4___&
 TheBlueNoteJazz -- _volume(70) {_chan(4) _pitchrange(200) _pitchbend(+200) _pitchcont do4________pitchbend(-200)_________ _pitchbend(0),_chan(2) _vel(30) _pitchrange(200) _pitchbend(-200) _pitchcont sol4 _______________pitchbend(+200)} Shakuhachi -- do4 re4 mi4 _transpose(-5) do4 re4 mi4
 
 f101 1.074 256 -7 200.000 120 -200.000 136 0.000
-i1 1.074 5.706 9.00 70.000 70.000 0.000 200.000 0.000 101.000 ; do4 -> + 200 to 0 cents
-i1 1.074 5.706 9.07 70.000 70.000 0.000 -200.000 200.000 0.000 ; sol4 -> -200 to + 200 cents
-i1 7.787 0.335 9.00 70.000 70.000 0.000 0.000 0.000 0.000 ; do4
-i1 8.122 0.336 9.02 70.000 70.000 0.000 0.000 0.000 0.000 ; re4
-i1 8.458 0.335 9.04 70.000 70.000 0.000 0.000 0.000 0.000 ; mi4
-i1 8.793 0.336 8.07 70.000 70.000 0.000 0.000 0.000 0.000 ; sol3
-i1 9.129 0.336 8.09 70.000 70.000 0.000 0.000 0.000 0.000 ; la3
-i1 9.465 0.335 8.11 70.000 70.000 0.000 0.000 0.000 0.000 ; si3
+i1 1.074 5.707 9.00 70.000 70.000 0.000 200.000 0.000 101.000 ; do4 -> + 200 to 0 cents
+i1 1.074 5.707 9.07 70.000 70.000 0.000 -200.000 200.000 0.000 ; sol4 -> -200 to + 200 cents
+i1 7.453 0.335 9.00 70.000 70.000 0.000 0.000 0.000 0.000 ; do4
+i1 7.788 0.336 9.02 70.000 70.000 0.000 0.000 0.000 0.000 ; re4
+i1 8.124 0.336 9.04 70.000 70.000 0.000 0.000 0.000 0.000 ; mi4
+i1 8.460 0.336 8.07 70.000 70.000 0.000 0.000 0.000 0.000 ; sol3
+i1 8.796 0.335 8.09 70.000 70.000 0.000 0.000 0.000 0.000 ; la3
+i1 9.131 0.336 8.11 70.000 70.000 0.000 0.000 0.000 0.000 ; si3
 
 
 // #30 Controlling pitchbend of two separate channels on overlapping time intervals in the same sequence. This works both in MIDI and Csound.
@@ -271,8 +271,8 @@ Shakuhachi -- _modrate(30) _modcont _mod(0) re4 ________________ _mod(16383) mi4
 
 Violin -- _modcont _pitchcont _mod(16383) _pitchbend(+200) re4_____ _pitchbend(-200) ________________ _pitchbend(0) _mod(0)
 
-f101 1.000 256 -7 200.000 70 -200.000 186 0.000
-i1 1.000 7.333 9.02 90.000 90.000 0.000 200.000 0.000 101.000 ; re4 -> + 200 to 0 cents
+f101 0.666 256 -7 200.000 70 -200.000 186 0.000
+i1 0.666 7.334 9.02 90.000 90.000 0.000 200.000 0.000 101.000 ; re4 -> + 200 to 0 cents
 
 
 // Channel pressure
@@ -298,8 +298,8 @@ Violin -- _chan(1) _presscont _press(K1=0) do4 _________________ _press(127) ___
 
 Violin -- _pressrate(30) _pitchrate(40) _pitchrange(200) _press(0) _pitchbend(0) _pitchcont _presscont do4 ____________ _pitchbend(+200) _____ _press(127) ___ _pitchbend(-200) _________ _press(0) ____ _pitchbend(0)
 
-f101 1.000 256 -7 0.000 98 200.000 60 -200.000 98 0.000
-i1 1.000 11.333 9.00 90.000 90.000 0.000 0.000 0.000 101.000 ; do4
+f101 0.666 256 -7 0.000 98 200.000 60 -200.000 98 0.000
+i1 0.666 11.334 9.00 90.000 90.000 0.000 0.000 0.000 101.000 ; do4
 
 
 // #40 Panoramic control

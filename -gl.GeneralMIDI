@@ -1,10 +1,10 @@
 // Bol Processor BP3
-// Glossary file saved as "-gl.GeneralMIDI". Date: 2025-03-13 07:00:48
+// Glossary file saved as "-gl.GeneralMIDI". Date: 2026-12-06 14:02:57 GMT
 // This glossary defines program changes used to select instruments following General MIDI specifications.
 
-// This information is for future developments. As per March 2025, glossaries are no longer used by BP3 grammars.
+// A grammar or data uses this glossary with a line '-gl.GeneralMIDI' on top. Its variables (e.g. 'Violin') are replaced by their definitions when items are played. See -da.checkControls.
 
-// You may change variable names, but names should remain consistent in all your projects. (See acceptable variable names under "variable" in the Help menu.)
+// You may change variable names, but names should remain consistent in all your projects. (See acceptable variable names under "variable" in the Help menu.) 
 
 // Beware that program change messages will be sent on the current channel, which should be the basic channel of the synthesizer (i.e. the one on which it receives mode messages).  This channel (default 1) may be changed by script instruction: MIDI set basic channel to •..
 
