@@ -1,10 +1,10 @@
 // Bol Processor BP3
-// MIDI interaction file saved as "-in.abc1". Date: 2026-12-05 14:13:27 GMT
+// MIDI interaction file saved as "-in.abc1". Date: 2026-12-06 10:39:34 GMT
 // This is a demo interactive file used with ‘-gr.koto3’
-// Beware that these commands must be sent by a keyboard set to
-// MIDI channel 15…
+// Beware that these commands must be sent by a keyboard set to MIDI channel 15
+// You can do a SEARCH & REPLACE to modify it
 
-BP2 script
+BP3 script
 Note convention = English
 
 IN Synchronize start ON-OFF F#4 channel 15
@@ -27,7 +27,7 @@ IN Synchro tag W7 = D3 channel 15
 IN Synchro tag W8 = D#3 channel 15
 IN Param K1 = controller #7 channel 15
 IN Param K2 = controller #17 channel 15
-IN Param K9 = controller #0 channel 15
+IN Param K9 = controller #0 channel 15 
 IN Parameter K10 = velocity C8 channel 15
 IN Mute ON C#4 channel 15
 IN Mute OFF A#4 channel 15
