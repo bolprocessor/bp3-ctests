@@ -1,5 +1,5 @@
 {
-    "header": "\/\/ Bol Processor BP3\n\/\/ Settings file saved as '-se.Visser.Waves'. Date: 2026-11-25 14:00:17 14NovGMT",
+    "header": "\/\/ Bol Processor BP3\n\/\/ Settings file saved as '-se.Visser.Waves'. Date: 2026-12-07 09:07:16 9DecGMT",
     "Quantization": {
         "name": "Quantization",
         "value": "10",
@@ -155,6 +155,12 @@
         "value": "4",
         "unit": "",
         "boolean": "0"
+    },
+    "StartFromOne": {
+        "name": "Number beats from\u00a01",
+        "value": "0",
+        "unit": "in the graphics (otherwise from 0)",
+        "boolean": "1"
     },
     "DisplayProduce": {
         "name": "Display production",

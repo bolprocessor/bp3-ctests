@@ -1,6 +1,8 @@
 // Bol Processor BP3
-// Glossary file saved as "-gl.GeneralMIDI". Date: 2026-12-06 14:51:26 GMT
+// Glossary file saved as "-gl.GeneralMIDI". Date: 2026-12-07 07:56:37 GMT
 // This glossary defines program changes used to select instruments following General MIDI specifications.
+
+// Read: https://bolprocessor.org/real-time-midi/#general-midi-synthesiser
 
 // A grammar or data uses this glossary with a line '-gl.GeneralMIDI' on top. Its variables (e.g. 'Violin') are replaced by their definitions when items are played. See -da.checkControls.
 
