@@ -1,0 +1,83 @@
+// Bol Processor BP3
+// Grammar saved as "-gr.asymmetric2". Date: 2026-12-10 14:33:36
+
+-se.asymmetric1
+
+
+// A variant of "-gr.asymmetric1" that produces sounds
+// Asymmetrical rhythms of Central Africa, after Marc Chemillier, "Les Mathématiques naturelles" (Odile Jacob, 2007 p. 127)
+// Each item is a cycle of 24 pulses divided into durations of 3 and 2 pulses, with an odd number of 2's
+// No two strokes of the rhythm are 12 pulses apart, so the cycle can never be cut into two equal halves
+// The rhythm is played on a high wood block (key 76), over the 24 pulses on a soft closed hi-hat (key 42), on channel 10 (General MIDI percussion)
+// _tempo(4) gives 4 pulses per second at the metronome of 60 beats per minute of "-se.asymmetric1"
+// Select "Non-stop improvize" to hear one cycle after another, each with a new rhythm
+
+gram#1[1] S --> _tempo(4) _chan(10) {_vel(110) Head U V, _vel(45) Pulses} /Reverse = 0/ /beats = 24/ /K1/
+
+
+-----
+
+RND
+
+
+// Choose the number of 'Two', i.e. of durations of 2 pulses (which must be odd)
+// 'Head' is only used as a dummy variable, as the purpose of the rule is to set flags
+
+gram#2[1] <3> Head --> Head /B = 3/ /A = 3/ _goto(3,0)
+gram#2[2] <1> Head --> Head /B = 9/ /A = 1/ _goto(3,0)
+
+
+-----
+
+RND
+
+
+// Choose a transformation
+// We use a flag 'K1' instead of a weight because it will be reset in subgrammar #6
+
+gram#3[1] /K1 - 1/ /A > 0/ Head --> Head /Atrans/ /A - 1/ /K2/ /K3/
+gram#3[2] /K1 - 1/ /B > 0/ Head --> Head /Btrans/ /B - 1/ /K4/
+
+
+-----
+
+ORD
+
+
+// 'a' transformation (both rules must be applied): a duration of 3 pulses on each side
+
+gram#4[1] /K2 - 1/ /Atrans/ U --> Three U
+gram#4[2] /K3 - 1/ /Atrans - 1/ V --> Three V
+
+
+-----
+
+ORD
+
+
+// 'b' transformation (only one rule is eligible): a duration of 2 pulses, alternately on each side
+
+gram#5[1] /K4 - 1/ /Btrans - 1/ /Reverse = 1/ U --> Two U /Reverse = 0/
+gram#5[2] /K4 - 1/ /Btrans - 1/ /Reverse = 0/ V --> Two V /Reverse = 1/
+
+
+----
+
+
+// Make a new selection if some transformations haven't been done yet
+
+gram#6[1] /A ≥ 1/ Head --> Head /K1/ _goto(3,0)
+gram#6[2] /B ≥ 1/ Head --> Head /K1/ _goto(3,0)
+
+
+------
+
+
+// Erase variables and write the sounds: a stroke at the start of each duration
+
+gram#7[1] U -->
+gram#7[2] V -->
+gram#7[3] Head -->
+gram#7[4] Three --> key#76 - -
+gram#7[5] Two --> key#76 -
+gram#7[6] Pulses --> key#42 key#42 key#42 key#42 key#42 key#42 key#42 key#42 key#42 key#42 key#42 key#42 key#42 key#42 key#42 key#42 key#42 key#42 key#42 key#42 key#42 key#42 key#42 key#42

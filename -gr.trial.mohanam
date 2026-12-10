@@ -1,5 +1,5 @@
 // Bol Processor BP3
-// Grammar saved as "-gr.trial.mohanam". Date: 2026-11-14 10:35:28
+// Grammar saved as "-gr.trial.mohanam". Date: 2026-12-10 14:10:31
 
 // -to.trial.mohanam
 -al.trial.mohanam
@@ -12,7 +12,7 @@
 
 
 // Remark (BB): this is an interesting way of using flags
-// Also note the 'trn' homomorphism used for tonal pattern modifications
+// Also note the 'trn' homomorphism used for tonal pattern modifications (not used here)
 
 
 // Use a flute sound with a patch which is sensitive to velocity
@@ -63,98 +63,107 @@ gram#5[6] <50-10> /Notes-2/ B --> Q2
 
 ---------------------------
 
+// Remove the A and B left when the flag 'Notes' was used up
+
+ORD
+gram#6[1] A --> lambda
+gram#6[2] B --> lambda
+
+
+---------------------------
+
 RND
-gram#6[1] R1 ?1 R2 --> ?1 ?1
-gram#6[2] R1 ?1 ?2 R2 --> ?1 ?2 ?1 ?2
-gram#6[3] R1 ?1 ?2 ?3 R2 --> ?1 ?2 ?3 ?1 ?2 ?3
-gram#6[4] R1 ?1 ?2 ?3 ?4 R2 --> ?1 ?2 ?3 ?4 ?1 ?2 ?3 ?4
-gram#6[5] R1 ?1 ?2 ?3 ?4 ?5 R2 --> ?1 ?2 ?3 ?4 ?5 ?1 ?2 ?3 ?4 ?5
+gram#7[1] R1 ?1 R2 --> ?1 ?1
+gram#7[2] R1 ?1 ?2 R2 --> ?1 ?2 ?1 ?2
+gram#7[3] R1 ?1 ?2 ?3 R2 --> ?1 ?2 ?3 ?1 ?2 ?3
+gram#7[4] R1 ?1 ?2 ?3 ?4 R2 --> ?1 ?2 ?3 ?4 ?1 ?2 ?3 ?4
+gram#7[5] R1 ?1 ?2 ?3 ?4 ?5 R2 --> ?1 ?2 ?3 ?4 ?5 ?1 ?2 ?3 ?4 ?5
 
 
 ------------------------
 
 RND
-gram#7[1] P4 --> P41
-gram#7[2] P4 --> P42
-gram#7[3] P4 --> P43
-gram#7[4] P4 --> P44
+gram#8[1] P4 --> P41
+gram#8[2] P4 --> P42
+gram#8[3] P4 --> P43
+gram#8[4] P4 --> P44
 
-gram#7[5] P3 --> P31
-gram#7[6] P3 --> P32
+gram#8[5] P3 --> P31
+gram#8[6] P3 --> P32
 
-gram#7[7] P2 --> P21
-gram#7[8] P2 --> P22
+gram#8[7] P2 --> P21
+gram#8[8] P2 --> P22
 
-gram#7[9] Q4 --> Q41
-gram#7[10] Q4 --> Q42
-gram#7[11] Q4 --> Q43
-gram#7[12] Q4 --> Q44
+gram#8[9] Q4 --> Q41
+gram#8[10] Q4 --> Q42
+gram#8[11] Q4 --> Q43
+gram#8[12] Q4 --> Q44
 
-gram#7[13] Q3 --> Q31
-gram#7[14] Q3 --> Q32
-gram#7[15] Q3 --> Q33
-gram#7[16] Q3 --> Q34
+gram#8[13] Q3 --> Q31
+gram#8[14] Q3 --> Q32
+gram#8[15] Q3 --> Q33
+gram#8[16] Q3 --> Q34
 
-gram#7[17] Q2 --> Q21
-gram#7[18] Q2 --> Q22
-gram#7[19] Q2 --> Q23
+gram#8[17] Q2 --> Q21
+gram#8[18] Q2 --> Q22
+gram#8[19] Q2 --> Q23
 
 
 ---------------------------
 
 RND
-gram#8[1] R1 --> lambda
-gram#8[2] R2 --> lambda
+gram#9[1] R1 --> lambda
+gram#9[2] R2 --> lambda
 
 
 ---------------------------
 
 RND [Effects] 
-gram#9[1] Str ?1 --> _vel(110) ?1 _vel(64)
-gram#9[2] Step3Up ?1 ?2 ?3 --> _vel(80) ?1 _vel(95) ?2 _vel(110) ?3 _vel(64)
-gram#9[3] Step3Dn ?1 ?2 ?3 --> _vel(110) ?1 _vel(95) ?2 _vel(80) ?3 _vel(64)
+gram#10[1] Str ?1 --> _vel(110) ?1 _vel(64)
+gram#10[2] Step3Up ?1 ?2 ?3 --> _vel(80) ?1 _vel(95) ?2 _vel(110) ?3 _vel(64)
+gram#10[3] Step3Dn ?1 ?2 ?3 --> _vel(110) ?1 _vel(95) ?2 _vel(80) ?3 _vel(64)
 
-gram#9[4] P41 --> sa6 re6 ga6 pa6
-gram#9[5] P42 --> re6 ga6 pa6 ga6
-gram#9[6] <0> P42 --> sa6 re6 ga6 re6
-gram#9[7] P43 --> dha6 pa6 ga6 pa6
-gram#9[8] <0> P43 --> ga6 re6 sa6 re6
-gram#9[9] P44 --> ga6 Str dha6 pa6 Str dha6
-gram#9[10] <0>P44 --> sa6 ga6 re6 ga6
+gram#10[4] P41 --> sa6 re6 ga6 pa6
+gram#10[5] P42 --> re6 ga6 pa6 ga6
+gram#10[6] <0> P42 --> sa6 re6 ga6 re6
+gram#10[7] P43 --> dha6 pa6 ga6 pa6
+gram#10[8] <0> P43 --> ga6 re6 sa6 re6
+gram#10[9] P44 --> ga6 Str dha6 pa6 Str dha6
+gram#10[10] <0>P44 --> sa6 ga6 re6 ga6
 
-gram#9[11] P31 --> ga6 pa6 dha6
-gram#9[12] <0> P31 --> sa6 re6 ga6
-gram#9[13] P32 --> sa6 ga6 re6
-gram#9[14] P33 --> Str ga6 re6 sa6
-gram#9[15] P34 --> Str sa7 dha6 pa6
-gram#9[16] <0> P34 --> ga6 re6 sa6
+gram#10[11] P31 --> ga6 pa6 dha6
+gram#10[12] <0> P31 --> sa6 re6 ga6
+gram#10[13] P32 --> sa6 ga6 re6
+gram#10[14] P33 --> Str ga6 re6 sa6
+gram#10[15] P34 --> Str sa7 dha6 pa6
+gram#10[16] <0> P34 --> ga6 re6 sa6
 
-gram#9[17] P21 --> ga6 pa6
-gram#9[18] <0> P21 --> sa6 re6
-gram#9[19] P22 --> sa6 Str ga6
+gram#10[17] P21 --> ga6 pa6
+gram#10[18] <0> P21 --> sa6 re6
+gram#10[19] P22 --> sa6 Str ga6
 
-gram#9[20] Q41 --> Str ga6 _ re6 sa6
-gram#9[21] <0> Q41 --> sa6 _ re6 sa6
-gram#9[22] Q42 --> Str re6 ga6 _ re6
-gram#9[23] <0> Q42 --> sa6 re6 _ sa6
-gram#9[24] Q43 --> ga6 _ pa6 Str dha6
-gram#9[25] <0> Q43 --> sa6 _ re6 ga6
-gram#9[26] Q44 --> Str sa6 re6 _ ga6
+gram#10[20] Q41 --> Str ga6 _ re6 sa6
+gram#10[21] <0> Q41 --> sa6 _ re6 sa6
+gram#10[22] Q42 --> Str re6 ga6 _ re6
+gram#10[23] <0> Q42 --> sa6 re6 _ sa6
+gram#10[24] Q43 --> ga6 _ pa6 Str dha6
+gram#10[25] <0> Q43 --> sa6 _ re6 ga6
+gram#10[26] Q44 --> Str sa6 re6 _ ga6
 
-gram#9[27] <0> Q31 --> pa6 _ dha6
-gram#9[28] Q31 --> sa6 _ re6
-gram#9[29] Q32 --> sa6 _ ga6
-gram#9[30] Q33 --> Str sa7 dha6
-gram#9[31] <0> Q33 --> sa6 re6 _
-gram#9[32] Q34 --> ga6 _ _
-gram#9[33] <0> Q34 --> re6 _ sa6
+gram#10[27] <0> Q31 --> pa6 _ dha6
+gram#10[28] Q31 --> sa6 _ re6
+gram#10[29] Q32 --> sa6 _ ga6
+gram#10[30] Q33 --> Str sa7 dha6
+gram#10[31] <0> Q33 --> sa6 re6 _
+gram#10[32] Q34 --> ga6 _ _
+gram#10[33] <0> Q34 --> re6 _ sa6
 
-gram#9[34] Q21 --> ga6 ga6
-gram#9[35] <0> Q21 --> sa6 sa6 [ just temporary ] 
-gram#9[36] Q22 --> pa6 pa6
-gram#9[37] <0> Q22 --> re6 re6
-gram#9[38] Q23 --> Str dha6 Str dha6
-gram#9[39] <0> Q23 --> ga6 ga6
+gram#10[34] Q21 --> ga6 ga6
+gram#10[35] <0> Q21 --> sa6 sa6 [ just temporary ] 
+gram#10[36] Q22 --> pa6 pa6
+gram#10[37] <0> Q22 --> re6 re6
+gram#10[38] Q23 --> Str dha6 Str dha6
+gram#10[39] <0> Q23 --> ga6 ga6
 
 
 // ---------------------------------------+
