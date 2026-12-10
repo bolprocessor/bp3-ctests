@@ -1,19 +1,28 @@
 // Bol Processor BP3
-// Grammar saved as "-gr.tryFlags". Date: 2026-11-06 15:39:39
+// Grammar saved as "-gr.tryFlags". Date: 2026-12-10 09:57:00
+
+-se.tryFlags
+
+
 -al.abc
+
 
 // First create string of ‘a’
 
 gram#1[1] S --> X /Num_total = 20/
 gram#1[2] /Num_total - 1/ X --> a X
 
+
 -----
+
 
 // Create flags counting 'a' and 'b'
 
 gram#2[1] X --> lambda /Num_a = 20/ /Num_b = 0/
 
+
 -----
+
 
 // Now replace 'a' with 'b' until they are in equal numbers
 
