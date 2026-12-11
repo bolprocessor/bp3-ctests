@@ -1,5 +1,5 @@
 // Bol Processor BP3
-// Grammar saved as "-gr.asymmetric2". Date: 2026-12-11 09:01:25
+// Grammar saved as "-gr.asymmetric2". Date: 2026-12-11 10:34:05
 
 -se.asymmetric1
 -in.asymmetric1
@@ -10,7 +10,7 @@
 // Each item is a cycle of 24 pulses divided into durations of 3 and 2 pulses, with an odd number of 2's
 // No two strokes of the rhythm are 12 pulses apart, so the cycle can never be cut into two equal halves
 // The rhythm is played on a high wood block (key 76), over the 24 pulses on a soft closed hi-hat (key 42), on channel 10 (General MIDI percussion)
-// _tempo(K9/15) gives 4 pulses per second (K9 = 60, set by INIT) at the metronome of 60 beats per minute of "-se.asymmetric1"; controller #0 on channel 1 changes K9 (see "-in.asymmetric1")
+// _tempo(K9/15) gives 4 pulses per second (K9 = 60, set by INIT) at the metronome of 60 beats per minute of "-se.asymmetric1"; controller #1 (modulation) on channel 1 changes K9 (see "-in.asymmetric1")
 // Select "Non-stop improvize" to hear one cycle after another, each with a new rhythm
 
 INIT:

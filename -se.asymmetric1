@@ -1,5 +1,5 @@
 {
-    "header": "\/\/ Bol Processor BP3\n\/\/ Settings file saved as '-se.asymmetric1'. Date: 2026-12-11 09:03:36 9DecGMT",
+    "header": "\/\/ Bol Processor BP3\n\/\/ Settings file saved as '-se.asymmetric1'. Date: 2026-12-11 10:34:48 10DecGMT",
     "Quantization": {
         "name": "Quantization",
         "value": "10",
@@ -284,7 +284,7 @@
     },
     "AdvanceTime": {
         "name": "Max advance time",
-        "value": "3",
+        "value": "1",
         "unit": "seconds (if not compute while playing)",
         "boolean": "0"
     },
