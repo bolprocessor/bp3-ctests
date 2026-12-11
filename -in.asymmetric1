@@ -1,0 +1,7 @@
+// Bol Processor BP3
+// MIDI interaction file saved as "-in.asymmetric1". Date: 2026-12-11 09:44:47 GMT
+// This interactive file is used with ‘-gr.asymmetric2’
+
+IN Param K9 = controller #1 channel 1
+IN Param K10 = controller #7 channel 1
+IN Param K11 = controller #11 channel 1
