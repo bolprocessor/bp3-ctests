@@ -7,3 +7,4 @@
 -tb.tryTimePatterns
 -md.Mozart.bpmd
 capture_2025-02-01.txt
+-gr.asymmetric
