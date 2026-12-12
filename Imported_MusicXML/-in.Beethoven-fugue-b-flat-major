@@ -2,9 +2,22 @@
 // MIDI interaction file saved as "-in.Beethoven-fugue-b-flat-major". Date: 2026-12-12 12:00:00 GMT
 // This interaction file is used with ‘-da.Beethoven-fugue-b-flat-major’
 // Volumes of the four instruments in real-time Csound, SuperCollider or OSC: value 90 leaves the level unchanged, 127 is +12 dB, 64 about -12 dB, 0 is silence
-// A controller sends its value only when it moves: until then the volume is 90
+// Pan: 64 leaves the position of the score unchanged, 0 is fully left, 127 fully right
+// Reverb: 64 leaves the reverb send unchanged, 127 sends 4 times more (+12 dB), 0 is dry
+// A controller sends its value only when it moves: until then the volume is 90, and the pan and reverb are those of the score
+// The faders are #48 to #51 (Akai APC mini mk2); the knobs #16 to #23 are an example: change them to those of your controller
 
 IN Volume instrument 1 = controller #48 channel 1 // violin (part 1)
 IN Volume instrument 4 = controller #49 channel 1 // violin_2 (part 2)
 IN Volume instrument 2 = controller #50 channel 1 // viola (part 3)
 IN Volume instrument 3 = controller #51 channel 1 // cello (part 4)
+
+IN Pan instrument 1 = controller #16 channel 1 // violin (part 1)
+IN Pan instrument 4 = controller #17 channel 1 // violin_2 (part 2)
+IN Pan instrument 2 = controller #18 channel 1 // viola (part 3)
+IN Pan instrument 3 = controller #19 channel 1 // cello (part 4)
+
+IN Reverb instrument 1 = controller #20 channel 1 // violin (part 1)
+IN Reverb instrument 4 = controller #21 channel 1 // violin_2 (part 2)
+IN Reverb instrument 2 = controller #22 channel 1 // viola (part 3)
+IN Reverb instrument 3 = controller #23 channel 1 // cello (part 4)
