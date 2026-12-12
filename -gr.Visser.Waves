@@ -5,9 +5,7 @@
 -tb.onebeat
 
 
-// This grammar was rewritten in November 2026 for the current convention of serial tools, producing exactly the same work.
-// The composer's _retro and _rotate were processed by the old algorithm, in which parameters such as _transpose() or _vel() kept their positions while notes and {} expressions moved, and in which the tool also applied to every nested expression.
-// Their results are spelled out by variables Frase1retro, Frase2rotate2 and Frase4rotate3, with the original instructions in comments.
+// This grammar was rewritten in November 2026 for the current convention of serial tools, producing exactly the same work. The composer's _retro and _rotate were processed by the old algorithm, in which parameters such as _transpose() or _vel() kept their positions while notes and {} expressions moved, and in which the tool also applied to every nested expression. Their results are spelled out by variables Frase1retro, Frase2rotate2 and Frase4rotate3, with the original instructions in comments.
 
 ORD
 

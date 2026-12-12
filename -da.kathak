@@ -3,13 +3,11 @@
 -se.kathak
 -al.kathak
 
-// This is an example of Kathak dance material composed by Pandit Birju Maharaj and documented by Andréine Bel
-// All these examples are in 'tintal' (16-beat measure)
+// This is an example of Kathak dance material composed by Pandit Birju Maharaj and documented by Andréine Bel. All these examples are in 'tintal' (16-beat measure)
 
 // MULTI CHANGE OF SPEED
 
-// Old notation: explicit "bol density" markers: "/4" etc.
-// Check that the last bol falls on the 17th beat
+// Old notation: explicit "bol density" markers: "/4" etc. Check that the last bol falls on the 17th beat
 
 /4 takiteta kite /6 takite takitetakite /8 takitetakitetaki
 tetakite /4 dhati dha-/4 taki tetakite /6 takitetakite

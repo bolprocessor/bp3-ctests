@@ -2,9 +2,7 @@
 // Data saved as "-da.tryRandomTime". Date: 2026-08-10 07:01:18
 -se.tryRandomTime
 
-// This example shows the effect of randomizing the timings of simple notes
-// The argument of _rndtime() is in milliseconds
-// Due to the 10ms quantization, _rndtime(x) has no effect when x < 10
+// This example shows the effect of randomizing the timings of simple notes. The argument of _rndtime() is in milliseconds. Due to the 10ms quantization, _rndtime(x) has no effect when x < 10
 
 _tempo(2) _rndtime(50) C4 D4 E4 F4 G4 A4 B4 C5
 

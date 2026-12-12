@@ -5,13 +5,7 @@
 -in.asymmetric1
 
 
-// A variant of "-gr.asymmetric1" that produces sounds
-// Asymmetrical rhythms of Central Africa, after Marc Chemillier, "Les Mathématiques naturelles" (Odile Jacob, 2007 p. 124-130)
-// Each item is a cycle of 24 pulses divided into durations of 3 and 2 pulses, with an odd number of 2's
-// No two strokes of the rhythm are 12 pulses apart, so the cycle can never be cut into two equal halves
-// The rhythm is played on a high wood block (key 76), over the 24 pulses on a soft closed hi-hat (key 42), on channel 10 (General MIDI percussion)
-// _tempo(K9/15) gives 4 pulses per second (K9 = 60, set by INIT) at the metronome of 60 beats per minute of "-se.asymmetric1"; controller #1 (modulation) on channel 1 changes K9 (see "-in.asymmetric1")
-// Select "Non-stop improvize" to hear one cycle after another, each with a new rhythm
+// A variant of "-gr.asymmetric1" that produces sounds. Asymmetrical rhythms of Central Africa, after Marc Chemillier, "Les Mathématiques naturelles" (Odile Jacob, 2007 p. 124-130). Each item is a cycle of 24 pulses divided into durations of 3 and 2 pulses, with an odd number of 2's. No two strokes of the rhythm are 12 pulses apart, so the cycle can never be cut into two equal halves. The rhythm is played on a high wood block (key 76), over the 24 pulses on a soft closed hi-hat (key 42), on channel 10 (General MIDI percussion) _tempo(K9/15) gives 4 pulses per second (K9 = 60, set by INIT) at the metronome of 60 beats per minute of "-se.asymmetric1"; controller #1 (modulation) on channel 1 changes K9 (see "-in.asymmetric1"). Select "Non-stop improvize" to hear one cycle after another, each with a new rhythm
 
 INIT:
 Set parameter K9 = 60

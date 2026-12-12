@@ -5,11 +5,7 @@
 -se.checkControls
 
 
-// These are examples of effects controlled by BP3
-// They can be played with a General MIDI synth or QuickTime MIDI.
-// MIDI users need a multi-timbral patch using channels 2 and 4, which we named
-// "-or.TheBlueNoteJazz". A patch under this name is available to QuickTime users and has been automatically loaded with this file. See the "Devices" menu.
-// Csound users may check the 'Write Csound scores' and 'Trace Csound' buttons (Settings window)
+// These are examples of effects controlled by BP3. They can be played with a General MIDI synth or QuickTime MIDI. MIDI users need a multi-timbral patch using channels 2 and 4, which we named "-or.TheBlueNoteJazz". A patch under this name is available to QuickTime users and has been automatically loaded with this file. See the "Devices" menu. Csound users may check the 'Write Csound scores' and 'Trace Csound' buttons (Settings window)
 // #1 Transposition. Default transposition is 0.
 
 Shakuhachi -- do4 re4 mi4 _transpose(-5) do4 re4 mi4 {fa4 mi4 re4,si4 la4 sol4 } _transpose(0) do4 {_transpose(-5) fa4 mi4 re4,si4 la4 sol4 } {fa4 mi4 re4,si4 la4 sol4} Shakuhachi -- do4 re4 mi4 _transpose(-5) do4 re4 mi4 mi4 re4 do4

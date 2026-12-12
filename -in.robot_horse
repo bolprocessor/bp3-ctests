@@ -1,0 +1,12 @@
+// Bol Processor BP3
+// MIDI interaction file saved as "-in.robot_horse". Date: 2026-12-12 12:00:00 GMT
+// This interaction file is used with ‘-gr.robot_horse’ in real-time OSC, with "Sounds with real-time Csound" checked
+// Volumes of the sounds of the horse (orchestra "robot_horse.orc" of ‘-cs.Horse’): value 90 leaves the level unchanged, 127 is +12 dB, 64 about -12 dB, 0 is silence
+// Several instruments may follow the same controller. A controller sends its value only when it moves: until then the volume is 90
+
+IN Volume instrument 6 = controller #48 channel 1 // hoofbeats: foreleftknee
+IN Volume instrument 8 = controller #48 channel 1 // hoofbeats: forerightknee
+IN Volume instrument 10 = controller #48 channel 1 // hoofbeats: hindlefthock
+IN Volume instrument 12 = controller #48 channel 1 // hoofbeats: hindrighthock
+IN Volume instrument 3 = controller #49 channel 1 // head: bridle bells and whinny
+IN Volume instrument 4 = controller #50 channel 1 // tail: swish

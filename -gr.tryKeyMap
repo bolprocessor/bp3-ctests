@@ -4,9 +4,7 @@
 -so.tryKeyMap
 -se.tryKeyMap
 
-// Listen, and then look at the descriptions of
-// Part1, Part2, etc. You can select any expression and type
-// command-P to play it separately...
+// Listen, and then look at the descriptions of Part1, Part2, etc. You can select any expression and type command-P to play it separately...
 
 ORD
 _mm(60) _striated

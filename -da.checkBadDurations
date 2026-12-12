@@ -4,8 +4,7 @@
 -se.checkBadDurations
 
 
-// Examples of good/bad durations attributed to tied notes (concatenations)
-// All these have been fixed on 2026-11-09
+// Examples of good/bad durations attributed to tied notes (concatenations). All these have been fixed on 2026-11-09
 
 [good] C4 D4& E4 &D4 F4
 

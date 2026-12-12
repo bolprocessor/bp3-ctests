@@ -1,19 +1,8 @@
 // Bol Processor BP3
 // Data saved as "-da.La_Campanella_Greiss". Date: 2026-12-04 09:00:00
 
-// Liszt, La Campanella, played live by Romuald Greiss on an 1850 Budynowicz piano
-// Wikimedia Commons, "Liszt-La_Campanella-Greiss.ogg", public domain:
-// https://upload.wikimedia.org/wikipedia/commons/c/ca/Liszt-La_Campanella-Greiss.ogg
-// Transcribed from the audio recording by the AI agent (skill bp-transcribe): notes,
-// velocities and pedal by the piano transcription model of Kong et al. (ByteDance), beats
-// by librosa; performance method, structured: a tempo every 2 beats following the
-// performer, notes released under the sustain pedal ending at the next onset (same sound),
-// velocities averaged over groups of notes (+/- 8), one velocity before each line
-// inherited by its fields.
-// Replay compared with the transcribed notes: 5164 notes paired, 96.3 % of onsets and
-// 86.9 % of sound ends within 30 ms, mean velocity difference 2.7.
-// Settings: quantization 10 ms.
-// Date: 4 December 2026
+// Liszt, La Campanella, played live by Romuald Greiss on an 1850 Budynowicz piano. Wikimedia Commons, "Liszt-La_Campanella-Greiss.ogg", public domain: https://upload.wikimedia.org/wikipedia/commons/c/ca/Liszt-La_Campanella-Greiss.ogg
+// Transcribed from the audio recording by the AI agent (skill bp-transcribe): notes, velocities and pedal by the piano transcription model of Kong et al. (ByteDance), beats by librosa; performance method, structured: a tempo every 2 beats following the performer, notes released under the sustain pedal ending at the next onset (same sound), velocities averaged over groups of notes (+/- 8), one velocity before each line inherited by its fields. Replay compared with the transcribed notes: 5164 notes paired, 96.3 % of onsets and. 86.9 % of sound ends within 30 ms, mean velocity difference 2.7. Settings: quantization 10 ms. Date: 4 December 2026
 
 -se.La_Campanella_Greiss
 

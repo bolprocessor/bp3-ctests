@@ -6,8 +6,7 @@
 -tb.startup
 
 
-// This model of theme-and-variation was inspired by an analysis by musicologist Nicolas Ruwet. It was done by a student of mine using a very old version of BP2. I have "recycled" it recently. Suggestions are welcome.
-// Variables starting with low-case characters are delimited with | | to avoid any confusion with terminal symbols.
+// This model of theme-and-variation was inspired by an analysis by musicologist Nicolas Ruwet. It was done by a student of mine using a very old version of BP2. I have "recycled" it recently. Suggestions are welcome. Variables starting with low-case characters are delimited with | | to avoid any confusion with terminal symbols.
 
 
 // Note that the alphabet is defining three homomorphisms: "m1", "m2", "mineur". Only "mineur" is used in this example.

@@ -4,14 +4,10 @@
 // This grammar was composed by Nadaka (nadaka@auroville.org.in) in July 1997.
 
 
-// This was a first attempt and there are musical mistakes. It is meant to give an
-// idea of improvisation in a ‘modern’ Carnatic style.
+// This was a first attempt and there are musical mistakes. It is meant to give an idea of improvisation in a ‘modern’ Carnatic style.
 
 
-// When Nadaka started designing the grammar he typed notes in abbreviated Indian
-// notation: S, R, G, M... However, there were no octave numbers. So I wrote
-// rules deciding on octaves, using Oc1, Oc2... as variables marking octave
-// changes. This method is obsolete now that octave numbers are handled.
+// When Nadaka started designing the grammar he typed notes in abbreviated Indian notation: S, R, G, M... However, there were no octave numbers. So I wrote rules deciding on octaves, using Oc1, Oc2... as variables marking octave changes. This method is obsolete now that octave numbers are handled.
 
 
 -to.Nadaka

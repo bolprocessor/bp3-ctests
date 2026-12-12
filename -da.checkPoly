@@ -6,16 +6,13 @@
 -se.checkPoly
 
 
-// All things you can do with “polymetric expressions”
-// (See on-line help under this entry
+// All things you can do with “polymetric expressions” (See on-line help under this entry
 
 
 // Select any of these expressions and do “Expand selection” (see Control panel)
 
 
-// Let us first study simple polymetric expressions.
-// Select each expression and click button "Expand selection" on the Control panel.
-// You may also play expressions to see the locations of pivots of sound-objects or notes.
+// Let us first study simple polymetric expressions. Select each expression and click button "Expand selection" on the Control panel. You may also play expressions to see the locations of pivots of sound-objects or notes.
 
 C4 D4, E4 F4 G4
 

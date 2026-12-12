@@ -6,10 +6,7 @@
 
 
 
-// These items are used for checking the control by MIDI input/output (e.g. a MIDI keyboard)
-// They work with both real-time MIDI and real-time Csound output options
-// When the (real-time) Csound server is running, no note can be sent via the MIDI output
-// Only Start, Stop and Continue events.
+// These items are used for checking the control by MIDI input/output (e.g. a MIDI keyboard). They work with both real-time MIDI and real-time Csound output options. When the (real-time) Csound server is running, no note can be sent via the MIDI output. Only Start, Stop and Continue events.
 
 G2 B2 _script(MIDI send Start) D2 _script(MIDI send Continue) _chan(2) E2 _script(MIDI send Stop)
 

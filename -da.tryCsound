@@ -5,24 +5,17 @@
 -se.tryCsound
 
 
-// File ?-da.tryCsound?
-// A few musical examples to check the production of Csound scores
-// Here, BP2 converts data from MIDI to Csound.
-// The other method is to attach bits of Csound scores to
-// sound-object prototypes (see ?-da.checkCsoundObjects?)
+// File ?-da.tryCsound? A few musical examples to check the production of Csound scores
+// Here, BP2 converts data from MIDI to Csound. The other method is to attach bits of Csound scores to sound-object prototypes (see ?-da.checkCsoundObjects?)
 
 
-// You will hear items on the MIDI output before they are saved as Csound scores.
-// If you don't want to use MIDI, uncheck "Use MIDI in/out" on the "Settings" window,
-// or check "Write item immediately".
+// You will hear items on the MIDI output before they are saved as Csound scores. If you don't want to use MIDI, uncheck "Use MIDI in/out" on the "Settings" window, or check "Write item immediately".
 
 
-// Since "Trace Csound" is checked, Csound scores are also displayed on the "Trace"
-// window. This can be changed in the "Settings" window (top).
+// Since "Trace Csound" is checked, Csound scores are also displayed on the "Trace" window. This can be changed in the "Settings" window (top).
 
 
-// We start with a simple example. Select the following item and type command-P
-// (Play selection), then answer 'yes' to "Save to file?".
+// We start with a simple example. Select the following item and type command-P (Play selection), then answer 'yes' to "Save to file?".
 
 A4 G4 C5 A4
 

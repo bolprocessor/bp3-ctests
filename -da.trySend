@@ -2,9 +2,7 @@
 // Data saved as "-da.trySend". Date: 2024-09-21 04:51:56
 -se.trySend
 
-// This file contains data that should be sent to -da.tryReceive via a virtual port
-// (e.g. "Bus 2" on Mac)
-// Read https://bolprocessor.org/capture-midi-input/ for explanations
+// This file contains data that should be sent to -da.tryReceive via a virtual port (e.g. "Bus 2" on Mac). Read https://bolprocessor.org/capture-midi-input/ for explanations
 
 C3 G3 D3 F3
 

@@ -4,9 +4,7 @@
 -se.da.Alan
 
 
-// Interaction between two performers in real-time MIDI or Csound
-// Open "-da.Beatrix" in another tab!
-// Read https://bolprocessor.org/interactions-in-midi-and-csound/ for explanations
+// Interaction between two performers in real-time MIDI or Csound. Open "-da.Beatrix" in another tab! Read https://bolprocessor.org/interactions-in-midi-and-csound/ for explanations
 
 
 // This one works with real-time MIDI, but not with real-time Csound, because the last note should be transferred, but Csound does not transfer note with duration > 0

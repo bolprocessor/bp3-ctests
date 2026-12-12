@@ -4,8 +4,7 @@
 -se.trySerialTools
 
 
-// This is temporary set of examples using serial tools:
-// "_retro", "_rndseq", "_randomize", "_rotate", "_ordseq", "_keymap" and "_keyxpand".
+// This is temporary set of examples using serial tools: "_retro", "_rndseq", "_randomize", "_rotate", "_ordseq", "_keymap" and "_keyxpand".
 
 
 // Only visual results are significant. No need to listen to sound rendering! To save time, select the "Event list" output format.

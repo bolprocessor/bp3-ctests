@@ -7,8 +7,7 @@
 // -cs.tryTunings
 
 
-// A set of examples to understand (and verify) the concatenation of tied notes (or sound-objects)
-// More info: https://bolprocessor.org/tied-notes/
+// A set of examples to understand (and verify) the concatenation of tied notes (or sound-objects). More info: https://bolprocessor.org/tied-notes/
 
 C4& . D4 . &C4
 

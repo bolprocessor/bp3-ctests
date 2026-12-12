@@ -1,17 +1,14 @@
 // Bol Processor BP3
 // Grammar saved as "-gr.Visser5". Date: 2026-11-28 08:04:54
 
-// -gr.Visser5 by Harm Visser (April 1998)
-// Play it in Csound or SuperCollider
+// -gr.Visser5 by Harm Visser (April 1998). Play it in Csound or SuperCollider
 -se.Visser5
 -tb.onebeat
 -cs.Beethoven-fugue-b-flat-major
 -sc.Beethoven-fugue-b-flat-major
 
 
-// This grammar was rewritten in November 2026 for the current convention of serial tools, producing exactly the same work.
-// The composer's _rotate instructions were processed by the old algorithm, in which parameters such as _transpose() or _keyxpand() and periods kept their positions while notes, silences and {} expressions moved. A rotation applied to the rest of its field, including every nested expression, adding up with the rotations inside it.
-// Their results are spelled out by the variables named "...rotateMinusN" (rotation by -N), with the original rules in comments.
+// This grammar was rewritten in November 2026 for the current convention of serial tools, producing exactly the same work. The composer's _rotate instructions were processed by the old algorithm, in which parameters such as _transpose() or _keyxpand() and periods kept their positions while notes, silences and {} expressions moved. A rotation applied to the rest of its field, including every nested expression, adding up with the rotations inside it. Their results are spelled out by the variables named "...rotateMinusN" (rotation by -N), with the original rules in comments.
 
 ORD
 _mm(60.0000) _striated

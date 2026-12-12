@@ -4,9 +4,7 @@
 -to.tryTunings
 
 // Read https://bolprocessor.org/minimising-a-polymetric-structure/
-// Clicking the "MINIMISE" button will add minimised polymetric structures to these examples. All of them can be minimised unless otherwise indicated.
-// Then check that the item and its minimised version produce the same sounds and images.
-// Click "Undo MINIMISE" to delete the minimised versions.
+// Clicking the "MINIMISE" button will add minimised polymetric structures to these examples. All of them can be minimised unless otherwise indicated. Then check that the item and its minimised version produce the same sounds and images. Click "Undo MINIMISE" to delete the minimised versions.
 
 {2, C4 C4 --}
 

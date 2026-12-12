@@ -3,8 +3,7 @@
 -cs.checkAllCsound
 -se.checkAllCsound
 
-// This grammar is used to play items in -da.checkAllCsound until "Play selection" has been implemented.
-// Set to <1> the weight of the rule you wish to activate.
+// This grammar is used to play items in -da.checkAllCsound until "Play selection" has been implemented. Set to <1> the weight of the rule you wish to activate.
 
 ORD
 

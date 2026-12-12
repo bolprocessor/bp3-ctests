@@ -5,8 +5,7 @@
 -to.tryScales
 
 
-// The Bohlen-Pierce "just intonation" scale
-// https://en.wikipedia.org/wiki/Bohlen-Pierce_scale
+// The Bohlen-Pierce "just intonation" scale https://en.wikipedia.org/wiki/Bohlen-Pierce_scale
 // Open "Bohlen-Pierce" in "-to.tryScales" to visualise intervals
 
 [This will sound correct if your MIDI device accepts pitchbend. The default block key is key #60] 

@@ -3,8 +3,7 @@
 -se.cloches
 -al.cloches1
 
-// Airs de sonneurs de cloches : 4 cloches A,B,C,D
-// Set the seed for randomisation to 2 or 3, 4, 5, 6, 8, but not to 1 or 7 as these will produce a timeout
+// Airs de sonneurs de cloches : 4 cloches A,B,C,D. Set the seed for randomisation to 2 or 3, 4, 5, 6, 8, but not to 1 or 7 as these will produce a timeout
 
 RND [Prendre une règle au hasard.] 
 

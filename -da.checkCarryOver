@@ -8,19 +8,7 @@
 -cs.Beethoven-fugue-b-flat-major
 
 
-// Carrying over the values of _volume(), _pan(), _mod(), _press(), _pitchbend() and additional parameters
-// to the following expressions (2026-11-12).
-// A fixed value is attached to the instrument if _ins() was given, or else to the part if _part() was given,
-// or else to the MIDI channel if _chan() was given, or else to instrument 1: an item starts with the implicit
-// values _ins(1) _part(1) _chan(1).
-// An expression that does not set the parameter takes the most recent value attached to its instrument,
-// its part or its channel (implicit values included).
-// A value of a continuous or stepwise variation (_volumecont, _pitchcont, etc.) is not carried over:
-// it erases the remembered value, and the following expressions get the default value.
-// A value only applies to expressions starting after it: fields of the same polymetric expression
-// starting at the same time do not share it.
-// The '-cs' file declares instruments 1 to 4, used by _ins(). The default volume is 90 in Csound
-// scores. In MIDI, the volume is a channel controller: a note with the default volume sends 90.
+// Carrying over the values of _volume(), _pan(), _mod(), _press(), _pitchbend() and additional parameters to the following expressions (2026-11-12). A fixed value is attached to the instrument if _ins() was given, or else to the part if _part() was given, or else to the MIDI channel if _chan() was given, or else to instrument 1: an item starts with the implicit values _ins(1) _part(1) _chan(1). An expression that does not set the parameter takes the most recent value attached to its instrument, its part or its channel (implicit values included). A value of a continuous or stepwise variation (_volumecont, _pitchcont, etc.) is not carried over: it erases the remembered value, and the following expressions get the default value. A value only applies to expressions starting after it: fields of the same polymetric expression starting at the same time do not share it. The '-cs' file declares instruments 1 to 4, used by _ins(). The default volume is 90 in Csound scores. In MIDI, the volume is a channel controller: a note with the default volume sends 90.
 
 [Within a sequence, a new channel keeps the current values. Expected volumes: C4 20, D4 20, E4 20] 
 _volume(20) C4 _chan(2) D4 _chan(3) E4

@@ -3,5 +3,4 @@
 -se.tryEnterNotes
 
 // Cf https://bolprocessor.org/enter-notes/
-// Use the following space to enter notes from a MIDI keyboard
-// In the settings, the note convention is ENGLISH. Change it as wished.
+// Use the following space to enter notes from a MIDI keyboard. In the settings, the note convention is ENGLISH. Change it as wished.

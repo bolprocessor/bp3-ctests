@@ -11,8 +11,7 @@
 // Composition by Kumar S. Subramanian, June 1995
 
 
-// Remark (BB): this is an interesting way of using flags
-// Also note the 'trn' homomorphism used for tonal pattern modifications (not used here)
+// Remark (BB): this is an interesting way of using flags. Also note the 'trn' homomorphism used for tonal pattern modifications (not used here)
 
 
 // Use a flute sound with a patch which is sensitive to velocity

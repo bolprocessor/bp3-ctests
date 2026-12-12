@@ -6,9 +6,7 @@
 -cs.0-default
 
 
-// This grammar was rewritten in November 2026 for the current convention of serial tools, producing exactly the same work.
-// The composer's _rotate instructions were processed by the old algorithm, in which parameters such as _transpose(), _vel() or _tempo() kept their positions while notes and {} expressions moved, and in which the rotation also applied to every nested expression, adding up with the rotations inside it.
-// Their results are spelled out by the variables named "...rotateN", with the original instructions in comments.
+// This grammar was rewritten in November 2026 for the current convention of serial tools, producing exactly the same work. The composer's _rotate instructions were processed by the old algorithm, in which parameters such as _transpose(), _vel() or _tempo() kept their positions while notes and {} expressions moved, and in which the rotation also applied to every nested expression, adding up with the rotations inside it. Their results are spelled out by the variables named "...rotateN", with the original instructions in comments.
 
 
 // You can play it in Csound or Supercollider

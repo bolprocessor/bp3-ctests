@@ -2,13 +2,9 @@
 // Grammar file saved as "-gr.ShapesInRhythm". Date: 2020-07-27 08:46:18
 -se.ShapesInRhythm.QTM
 
-// This is "ShapesInRhythm", a grammar generating a single piece used for the performance of Cronos. It was composed by choreographer Andreine Bel. Part of the material is taken from kathak compositions.
-// The piece comprises 9 parts using very different sound "patches". It will not make  sense unless played on Roland D-50 with Musitronics extension card. I am sending it on audio cassette to registered users.
+// This is "ShapesInRhythm", a grammar generating a single piece used for the performance of Cronos. It was composed by choreographer Andreine Bel. Part of the material is taken from kathak compositions. The piece comprises 9 parts using very different sound "patches". It will not make  sense unless played on Roland D-50 with Musitronics extension card. I am sending it on audio cassette to registered users.
 
-// Production and time-setting take 14mn on my old Mac IIci
-// but only 2mn 30s on a PowerBook 5300cs...
-// Needs about 4500 Kbytes RAM for program and data
-// Needs 30ms quantization, yielding K = 222 and 2536 sound-objects.
+// Production and time-setting take 14mn on my old Mac IIci but only 2mn 30s on a PowerBook 5300cs... Needs about 4500 Kbytes RAM for program and data. Needs 30ms quantization, yielding K = 222 and 2536 sound-objects.
 
 // At the time this grammar was created, BP2 did not support articulation nor glossary.  In fact, this grammar highlighted the need for such features.
 

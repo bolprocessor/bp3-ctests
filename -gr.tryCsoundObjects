@@ -5,8 +5,7 @@
 -se.tryCsoundObjects
 -al.tryCsoundObjects
 
-// Check the production of Csound scores using sound-objects whose prototypes contain Csound scores.
-// Productions of these rules are listed and fully explained on article Csound objects (https://bolprocessor.org/csound-objects/).
+// Check the production of Csound scores using sound-objects whose prototypes contain Csound scores. Productions of these rules are listed and fully explained on article Csound objects (https://bolprocessor.org/csound-objects/).
 
 // Play the following musical items and look at the Csound scores BP2/BP3 has produced, in comparison with the ones contained in sound-object prototypes 'a', 'b', 'c', 'midiobject'.
 

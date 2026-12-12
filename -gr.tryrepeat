@@ -3,12 +3,9 @@
 -se.tryrepeat
 -al.abc
 
-// This grammar creates a string a...b...c... with equal number of occurrences of a,b,c. The number is set by K1
-// Two important points:
+// This grammar creates a string a...b...c... with equal number of occurrences of a,b,c. The number is set by K1. Two important points:
 // (1) use 'ORD' so that erase rules are not seen first
-// (2) use weights <1-1> so that the 'repeat' rules are seen once only.
-// You would get similar results with 'RND' if erase rules are in the next subgrammar
-// You can avoid weights by using '_failed(x,y)' procedures
+// (2) use weights <1-1> so that the 'repeat' rules are seen once only. You would get similar results with 'RND' if erase rules are in the next subgrammar. You can avoid weights by using '_failed(x,y)' procedures
 
 ORD
 

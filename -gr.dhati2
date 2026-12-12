@@ -8,9 +8,7 @@
 -kb.tabla.qwerty
 
 
-// Grammar of "dhatidhagena" qa'ida commented in Kippen & Bel (1992)
-// "Modelling Music with Grammars...", in Marsden & Pople (eds)
-// "Computer Representations and Models in Music", Academic Press.
+// Grammar of "dhatidhagena" qa'ida commented in Kippen & Bel (1992) "Modelling Music with Grammars...", in Marsden & Pople (eds) "Computer Representations and Models in Music", Academic Press.
 
 RND
 gram#1[1] S <-> 4+4+4+4/4 (=A16)(=V8)(=A'8)*(:A16)(:V8)(=A8)

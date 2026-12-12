@@ -1,17 +1,7 @@
 // Bol Processor BP3
 // Grammar saved as "-gr.Peterson_style_piano". Date: 2026-12-01 17:33:30
 
-// This grammar was entirely created by the AI agent on 30 November 2026
-// It took inspiration from a real performance transcribed in -da.Watch_What_Happens_by_Oscar_Peterson
-// Right hand on MIDI channel 1, left hand on channel 2, as in the imported score.
-// Form: rubato intro (4 bars), three choruses AABA of 32 bars in F major, ending. About 3 minutes at 132 beats per minute.
-// Chorus 1: the 'head', with block chords in the right hand and light left-hand shells.
-// Chorus 2: bebop solo in swung eighths, with walking bass and rootless chords in the left hand.
-// Chorus 3: 'shout' chorus with octaves, tremolos, fast runs and stride left hand.
-// Every half bar picks a right-hand and a left-hand pattern at random, so each production is different
-// (set 'Seed for randomization' to 0 in the settings for a new piece at each production).
-// Patterns are written for a chord on C and transposed to each chord with _transpose().
-// Swing: a beat 'X _ Y' is a long-short pair (2/3 + 1/3 of a beat).
+// This grammar was entirely created by the AI agent on 30 November 2026. It took inspiration from a real performance transcribed in -da.Watch_What_Happens_by_Oscar_Peterson. Right hand on MIDI channel 1, left hand on channel 2, as in the imported score. Form: rubato intro (4 bars), three choruses AABA of 32 bars in F major, ending. About 3 minutes at 132 beats per minute. Chorus 1: the 'head', with block chords in the right hand and light left-hand shells. Chorus 2: bebop solo in swung eighths, with walking bass and rootless chords in the left hand. Chorus 3: 'shout' chorus with octaves, tremolos, fast runs and stride left hand. Every half bar picks a right-hand and a left-hand pattern at random, so each production is different (set 'Seed for randomization' to 0 in the settings for a new piece at each production). Patterns are written for a chord on C and transposed to each chord with _transpose(). Swing: a beat 'X _ Y' is a long-short pair (2/3 + 1/3 of a beat).
 
 
 -se.Peterson_style_piano

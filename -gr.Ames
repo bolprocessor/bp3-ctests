@@ -5,8 +5,7 @@
 -cs.tryTunings
 
 
-// A grammar illustrating the construction of a rather
-// complex time structure with an undetermined rest.
+// A grammar illustrating the construction of a rather complex time structure with an undetermined rest.
 
 ORD
 _mm(60.0000) _striated

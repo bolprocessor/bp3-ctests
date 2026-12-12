@@ -2,19 +2,13 @@
 // Grammar saved as "-gr.koto3". Date: 2026-12-06 14:36:48
 
 // File “-gr.koto3”
-// A sort of unidimensional cellular automaton producing a
-// sort of "Turkish music"!
+// A sort of unidimensional cellular automaton producing a sort of "Turkish music"!
 
 
-// "Koto" selects the koto sound (program 108) of a General MIDI synthesizer.
-// It is defined in the glossary "-gl.GeneralMIDI".
-// The piece was first played with sound patch C-36 "Koto"
-// of a Roland D50 or D550 synthesizer (memory card PN-D50-O2).
+// "Koto" selects the koto sound (program 108) of a General MIDI synthesizer. It is defined in the glossary "-gl.GeneralMIDI". The piece was first played with sound patch C-36 "Koto" of a Roland D50 or D550 synthesizer (memory card PN-D50-O2).
 
 
-// In real-time MIDI, you may use a MIDI keyboard on channel 15 to control BP3,
-// following the interaction file "-in.abc1": e.g. controller #0 sets K9,
-// the weight of rule gram#1[2] , and key F5 stops the performance.
+// In real-time MIDI, you may use a MIDI keyboard on channel 15 to control BP3, following the interaction file "-in.abc1": e.g. controller #0 sets K9, the weight of rule gram#1[2] , and key F5 stops the performance.
 
 
 // More comments: https://bolprocessor.org/interactive-improvisation/

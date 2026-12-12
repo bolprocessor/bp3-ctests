@@ -6,9 +6,7 @@
 -tb.Mozart
 
 
-// Use a harpsichord or piano sound
-// Microtonal scales are used to produce just-intonation as per the harmonic context
-// Read https://bolprocessor.org/just-intonation-framework/ for explanations
+// Use a harpsichord or piano sound. Microtonal scales are used to produce just-intonation as per the harmonic context. Read https://bolprocessor.org/just-intonation-framework/ for explanations
 
 ORD
 

@@ -2,10 +2,7 @@
 // Grammar saved as "-gr.765432". Date: 2026-04-23 17:55:39
 -se.765432
 
-// This is "765432", a polyrhythmic piece composed by Andrine Bel for the Cronos dance production (1994). It was performed by Suresh, Smriti, Olivier, etc. as you will guess from variable names.
-// Computation takes about 3mn 50sec on Mac II-ci.
-// It's a good idea to use "Find" if you want to trace variables across the grammar.
-// Glossaries had not yet been implemented when this grammar was designed. The last subgrammar could be replaced with "-gl.D50"
+// This is "765432", a polyrhythmic piece composed by Andrine Bel for the Cronos dance production (1994). It was performed by Suresh, Smriti, Olivier, etc. as you will guess from variable names. Computation takes about 3mn 50sec on Mac II-ci. It's a good idea to use "Find" if you want to trace variables across the grammar. Glossaries had not yet been implemented when this grammar was designed. The last subgrammar could be replaced with "-gl.D50"
 
 ORD
 GRAM#1[1] S --> Internal C47 Part1 Canon C46 _vel(90) Part2

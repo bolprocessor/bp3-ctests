@@ -3,9 +3,7 @@
 -se.tryDerivationModes
 -al.abc
 
-// Try the following grammar to produce a “BP data file” output for each mode of derivation: ORD, RND, etc.
-// When not specified, the mode is RND
-// Read page https://bolprocessor.org/derivation-modes/
+// Try the following grammar to produce a “BP data file” output for each mode of derivation: ORD, RND, etc. When not specified, the mode is RND. Read page https://bolprocessor.org/derivation-modes/
 
 // ORD
 // RND

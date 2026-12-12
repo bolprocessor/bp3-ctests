@@ -3,8 +3,7 @@
 -cs.tryCsound
 -se.tryCsound
 
-// Note that "Reset rule weights" is inactive. After producing two
-// items this grammar will run forever without producing.
+// Note that "Reset rule weights" is inactive. After producing two items this grammar will run forever without producing.
 
 RND
 gram#1[1] <1-1> S --> _ins(3) _volumecont _volume(127) A4 G4 C5 A5 A4 G4 C5 A5 _volume(0)

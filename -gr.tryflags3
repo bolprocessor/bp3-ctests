@@ -6,11 +6,7 @@
 -al.abc
 
 
-// This grammar produces ALL strings of length 8 containing a's and b's, and c's in positions 4 and 6. Every string contains at least two a's.
-// Note the five infinite-weight rules. If several of them are candidate then the first one is selected.
-// Rules 5 and 8 add an 'a' only when the string would otherwise end with fewer than two a's.
-// In the settings, "Produce all items" is ON.
-// The number of different strings thus produced is 57.
+// This grammar produces ALL strings of length 8 containing a's and b's, and c's in positions 4 and 6. Every string contains at least two a's. Note the five infinite-weight rules. If several of them are candidate then the first one is selected. Rules 5 and 8 add an 'a' only when the string would otherwise end with fewer than two a's. In the settings, "Produce all items" is ON. The number of different strings thus produced is 57.
 
 RND
 GRAM#1[1] S --> X /pos = 1/ /done = 0/

@@ -4,14 +4,9 @@
 -da.acceleration
 -wg.acceleration
 
-// A grammar by Harm Visser
-// October 1997
+// A grammar by Harm Visser. October 1997
 
-// This grammar creates a “sawtooth-rhythm”… I have used an
-// interesting way of recursion. Furthermore: I 'rewrite'
-// BP2-notation-possibility (C3, do4, etc), in a more numerical
-// notation; its handy when you want to use a more algorithmic
-// approach. (Harm)
+// This grammar creates a “sawtooth-rhythm”… I have used an interesting way of recursion. Furthermore: I 'rewrite'. BP2-notation-possibility (C3, do4, etc), in a more numerical notation; its handy when you want to use a more algorithmic approach. (Harm)
 
 ORD
 
