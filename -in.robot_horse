@@ -2,7 +2,11 @@
 // MIDI interaction file saved as "-in.robot_horse". Date: 2026-12-12 12:00:00 GMT
 // This interaction file is used with ‘-gr.robot_horse’ in real-time OSC, with "Sounds with real-time Csound" checked
 // Volumes of the sounds of the horse (orchestra "robot_horse.orc" of ‘-cs.Horse’): value 90 leaves the level unchanged, 127 is +12 dB, 64 about -12 dB, 0 is silence
-// Several instruments may follow the same controller. A controller sends its value only when it moves: until then the volume is 90
+// Pan: 64 leaves the position of each sound unchanged (front legs on the right, hind legs on the left, head in front), 0 is fully left, 127 fully right
+// Reverb: 64 leaves the reverb send unchanged, 127 sends 4 times more (+12 dB), 0 is dry
+// Several instruments may follow the same controller. A controller sends its value only when it moves: until then the volume is 90,
+// and the pan and reverb are those of the orchestra
+// The faders are #48 to #50 (Akai APC mini mk2); the knobs #16 to #18 and #20 to #22 are an example: change them to those of your controller
 
 IN Volume instrument 6 = controller #48 channel 1 // hoofbeats: foreleftknee
 IN Volume instrument 8 = controller #48 channel 1 // hoofbeats: forerightknee
@@ -10,3 +14,17 @@ IN Volume instrument 10 = controller #48 channel 1 // hoofbeats: hindlefthock
 IN Volume instrument 12 = controller #48 channel 1 // hoofbeats: hindrighthock
 IN Volume instrument 3 = controller #49 channel 1 // head: bridle bells and whinny
 IN Volume instrument 4 = controller #50 channel 1 // tail: swish
+
+IN Pan instrument 6 = controller #16 channel 1 // hoofbeats: foreleftknee
+IN Pan instrument 8 = controller #16 channel 1 // hoofbeats: forerightknee
+IN Pan instrument 10 = controller #16 channel 1 // hoofbeats: hindlefthock
+IN Pan instrument 12 = controller #16 channel 1 // hoofbeats: hindrighthock
+IN Pan instrument 3 = controller #17 channel 1 // head: bridle bells and whinny
+IN Pan instrument 4 = controller #18 channel 1 // tail: swish
+
+IN Reverb instrument 6 = controller #20 channel 1 // hoofbeats: foreleftknee
+IN Reverb instrument 8 = controller #20 channel 1 // hoofbeats: forerightknee
+IN Reverb instrument 10 = controller #20 channel 1 // hoofbeats: hindlefthock
+IN Reverb instrument 12 = controller #20 channel 1 // hoofbeats: hindrighthock
+IN Reverb instrument 3 = controller #21 channel 1 // head: bridle bells and whinny
+IN Reverb instrument 4 = controller #22 channel 1 // tail: swish
