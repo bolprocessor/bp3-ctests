@@ -1,0 +1,10 @@
+// Bol Processor BP3
+// MIDI interaction file saved as "-in.Beethoven-fugue-b-flat-major". Date: 2026-12-12 12:00:00 GMT
+// This interaction file is used with ‘-da.Beethoven-fugue-b-flat-major’
+// Volumes of the four instruments in real-time Csound, SuperCollider or OSC: value 90 leaves the level unchanged, 127 is +12 dB, 64 about -12 dB, 0 is silence
+// A controller sends its value only when it moves: until then the volume is 90
+
+IN Volume instrument 1 = controller #48 channel 1 // violin (part 1)
+IN Volume instrument 4 = controller #49 channel 1 // violin_2 (part 2)
+IN Volume instrument 2 = controller #50 channel 1 // viola (part 3)
+IN Volume instrument 3 = controller #51 channel 1 // cello (part 4)
