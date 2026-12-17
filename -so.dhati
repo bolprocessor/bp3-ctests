@@ -1,5 +1,5 @@
 {
-    "header": "// Bol Processor BP3\n// Object prototypes file saved as \"-so.dhati\". Date: 2024-06-12 13:06:13\n// Converted to JSON format. Date: 2026-11-11 18:00:08 GMT",
+    "header": "// Bol Processor BP3\n// Object prototypes file saved as \"-so.dhati\". Date: 2026-12-15 18:07:22 GMT",
     "Prototype tick key": {
         "key": "PrototypeTickKey",
         "value": 84
@@ -766,7 +766,7 @@
                 "key": "division",
                 "value": 1000
             },
-            "Csound score": "<HTML>; Csound score<BR>i1 0.000 0.124 8.05 90.000 90.000 0.000 0.000 0.000 0.000 ; F4<BR>i1 0.000 0.146 7.05 90.000 90.000 0.000 0.000 0.000 0.000 ; F3<BR>i1 1.000 0.854 0.00 0 0 ; silence<BR>e<BR></HTML>",
+            "Csound score": "<HTML>; Csound score<BR>i1 0.000 0.124 8.05 90.000 90.000 0.000 0.000 0.000 0.000 ; F4<BR>i1 0.000 0.146 7.05 90.000 90.000 0.000 0.000 0.000 0.000 ; F3<BR></HTML>",
             "Size of MIDI code": {
                 "key": "MIDIcodesize",
                 "value": 15
@@ -1795,7 +1795,7 @@
                 "key": "division",
                 "value": 1000
             },
-            "Csound score": "<HTML>; Csound score<BR>i1 0.000 0.059 8.09 90.000 90.000 0.000 0.000 0.000 0.000 ; A4<BR>i1 0.001 0.059 8.11 90.000 90.000 0.000 0.000 0.000 0.000 ; B4<BR>i1 0.000 0.060 8.07 90.000 90.000 0.000 0.000 0.000 0.000 ; G4<BR>e<BR></HTML>",
+            "Csound score": "<HTML>; Csound score<BR>i1 0.000 0.059 8.09 90.000 90.000 0.000 0.000 0.000 0.000 ; A4<BR>i1 0.001 0.059 8.11 90.000 90.000 0.000 0.000 0.000 0.000 ; B4<BR>i1 0.000 0.060 8.07 90.000 90.000 0.000 0.000 0.000 0.000 ; G4<BR></HTML>",
             "Size of MIDI code": {
                 "key": "MIDIcodesize",
                 "value": 21

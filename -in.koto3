@@ -1,0 +1,6 @@
+// Bol Processor BP3
+// MIDI interaction file saved as "-in.koto3". Date: 2026-12-17 11:51:34 GMT
+// This is an interactive file used by -gr.koto3
+
+IN Param K9 = controller #48 channel 1
+IN Quit E7 channel 1
