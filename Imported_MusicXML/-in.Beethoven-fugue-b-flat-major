@@ -1,5 +1,5 @@
 // Bol Processor BP3
-// MIDI interaction file saved as "-in.Beethoven-fugue-b-flat-major". Date: 2026-12-17 12:17:53 GMT
+// MIDI interaction file saved as "-in.Beethoven-fugue-b-flat-major". Date: 2026-12-17 13:22:45 GMT
 // This interaction file is used with ‘-da.Beethoven-fugue-b-flat-major’
 // Volumes of the four instruments in real-time Csound, SuperCollider or OSC: with the ranges below, 64 leaves the level unchanged, 127 is +12 dB, 90 about +6 dB, 1 about -73 dB, 0 is silence
 // Pan: 64 leaves the position of the score unchanged, 0 is fully left, 127 fully right
