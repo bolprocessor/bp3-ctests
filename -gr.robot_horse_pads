@@ -1,5 +1,5 @@
 // Bol Processor BP3
-// Grammar saved as "-gr.robot_horse_pads". Date: 2026-12-18 12:58:31
+// Grammar saved as "-gr.robot_horse_pads". Date: 2026-12-18 13:03:10
 
 -se.robot_horse_pads
 -al.robot_horse
@@ -47,7 +47,7 @@ gram#2[2] <K12> Gait --> walk _ walk _
 gram#2[3] <K13> Gait --> trot trot trot trot
 gram#2[4] <K14> Gait --> canter canter canter canter
 gram#2[5] <K15> Gait --> gallop gallop gallop gallop
-gram#2[6] <K16> Gait --> _tempo(4/3) gallop gallop gallop gallop gallop gallop _tempo(1)
+gram#2[6] <K16> Gait --> {4, gallop gallop gallop gallop gallop gallop}
 gram#2[7] <K17> Gait --> gallop gallop jump _
 gram#2[8] <K18> Gait --> {rear _ _ _, neigh}
 
