@@ -9,7 +9,7 @@
 -py.horse
 
 
-// The galloping horse of "-gr.robot_horse", ridden from the pads of a MIDI controller such as the Akai APC mini mk2. Output format "Real-time OSC", with START THE ROBOT. See https://bolprocessor.org/robot-horse/
+// The galloping horse of "-gr.robot_horse", ridden from the pads of a MIDI controller such as the Akai APC mini mk2. Output format "Real-time OSC": PRODUCE ITEM(S) starts the robot if it is not running. See https://bolprocessor.org/robot-horse/
 
 
 // "Non-stop improvize" is on in "-se.robot_horse_pads": each item is a phrase of 4 beats (2 seconds), made of the gait (first field), a movement of the head and a movement of the tail.
@@ -27,7 +27,13 @@
 // The faders work as in "-gr.robot_horse": volume, pan and reverb of the sounds of the hoofs, head and tail.
 
 
-// At the start, the first option of each group is chosen: <K11=127> is the first weight with a positive value. The pads decide afterwards.
+// Each variable has one rule per option, whose weight is a parameter K: the gait (gram#2) uses K11 to K18, the head (gram#3) K21 to K23 (still, tossed twice, neighing), the tail (gram#4) K31 and K32 (still, swishing).
+
+
+// Four silences "- - - -" send nothing to the head or the tail for the four beats of the phrase, so they stay where they are (the gaits move the neck, not the head). In "toss _ toss _", each "_" prolongs the gesture before it by one beat.
+
+
+// At the start, the horse stands still, with its head and tail still: <K11=127>, <K21=127> and <K31=127> are the first weights of their groups with a positive value, and the interaction file sets the other weights of each group to 0 until a pad is pressed.
 
 RND
 gram#1[1] S --> {Gait, Head, Tail}
