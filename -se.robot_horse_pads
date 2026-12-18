@@ -1,5 +1,5 @@
 {
-    "header": "// Bol Processor BP3\n// Settings file saved as '-se.robot_horse_pads'. Date: 2026-12-17 19:45:00",
+    "header": "\/\/ Bol Processor BP3\n\/\/ Settings file saved as '-se.robot_horse_pads'. Date: 2026-12-18 11:29:46 11DecGMT",
     "Quantization": {
         "name": "Quantization",
         "value": "10",
@@ -33,7 +33,7 @@
     "Pclock": {
         "name": "Pclock",
         "value": "1",
-        "unit": "Pclock/Qclock is the period of metronome (seconds)",
+        "unit": "Pclock\/Qclock is the period of metronome (seconds)",
         "boolean": "0"
     },
     "Qclock": {
@@ -45,7 +45,7 @@
     "NoteConvention": {
         "name": "Note convention",
         "value": "0",
-        "unit": "0 = English: C, D, E...<br />1 = Italian/Spanish/French: do, re, mi...<br />2 = Indian: sa, re, ga...<br />3 = Keys<br />4 = Only from tonal scales(s)",
+        "unit": "0 = English: C, D, E...<br \/>1 = Italian\/Spanish\/French: do, re, mi...<br \/>2 = Indian: sa, re, ga...<br \/>3 = Keys<br \/>4 = Only from tonal scales(s)",
         "boolean": "0"
     },
     "B#_instead_of_C": {
@@ -122,13 +122,13 @@
     },
     "ShowGraphic": {
         "name": "Show graphics",
-        "value": "1",
+        "value": "0",
         "unit": "Object graph or Pianoroll, see below",
         "boolean": "1"
     },
     "ShowObjectGraph": {
         "name": "Show object graph",
-        "value": "1",
+        "value": "0",
         "unit": "",
         "boolean": "1"
     },
@@ -155,6 +155,12 @@
         "value": "2",
         "unit": "",
         "boolean": "0"
+    },
+    "StartFromOne": {
+        "name": "Number beats from\u00a01",
+        "value": "0",
+        "unit": "in the graphics (otherwise from 0)",
+        "boolean": "1"
     },
     "DisplayProduce": {
         "name": "Display production",
@@ -309,7 +315,7 @@
     "ResetFlags": {
         "name": "Reset rule flags",
         "value": "1",
-        "unit": "/this is a flag/",
+        "unit": "\/this is a flag\/",
         "boolean": "1"
     },
     "ResetControllers": {
@@ -348,12 +354,6 @@
         "unit": "(not implemented)",
         "boolean": "1"
     },
-    "IgnoreFields": {
-        "name": "Ignore field separators",
-        "value": "0",
-        "unit": "Unchecked by default, not advised",
-        "boolean": "1"
-    },
     "TraceZouleb": {
         "name": "Trace serial tools Zouleb()",
         "value": "0",
@@ -367,7 +367,7 @@
         "boolean": "1"
     },
     "TraceNoteOn": {
-        "name": "Trace NoteOn/NoteOff",
+        "name": "Trace NoteOn\/NoteOff",
         "value": "0",
         "unit": "(only for short items)",
         "boolean": "1"
@@ -399,7 +399,7 @@
     "StrikeAgainDefault": {
         "name": "Strike again NoteOn's",
         "value": "1",
-        "unit": "Keep checked unless you know why!<br>(Read https://bolprocessor.org/control-noteon-noteoff/)",
+        "unit": "Keep checked unless you know why!<br>(Read https:\/\/bolprocessor.org\/control-noteon-noteoff\/)",
         "boolean": "1"
     },
     "DeftVelocity": {
@@ -439,7 +439,7 @@
         "boolean": "0"
     },
     "StopPauseContinue": {
-        "name": "Respond to  Stop/Continue",
+        "name": "Respond to  Stop\/Continue",
         "value": "1",
         "unit": "(if a MIDI input is active)",
         "boolean": "1"
@@ -453,7 +453,7 @@
     "MinPeriod": {
         "name": "Minimum period",
         "value": "200",
-        "unit": "ms (deft 200, at least 2 times the Quantization)<br>This is used for positioning sound-objects<br>(Read https://bolprocessor.org/control-noteon-noteoff/)",
+        "unit": "ms (deft 200, at least 2 times the Quantization)<br>This is used for positioning sound-objects<br>(Read https:\/\/bolprocessor.org\/control-noteon-noteoff\/)",
         "boolean": "0"
     },
     "TraceCaptureAnalysis": {
@@ -465,7 +465,7 @@
     "LiveGrammar": {
         "name": "Follow grammar(s)",
         "value": "0",
-        "unit": "(Read https://bolprocessor.org/live-coding/)",
+        "unit": "(Read https:\/\/bolprocessor.org\/live-coding\/)",
         "boolean": "1"
     },
     "SyncChange": {
@@ -500,7 +500,7 @@
     },
     "UrlToPush": {
         "name": "url_to_push",
-        "value": "http://localhost/bolprocessor/php/note_push.php",
+        "value": "http:\/\/localhost\/bolprocessor\/php\/note_push.php",
         "boolean": "0"
     }
 }
