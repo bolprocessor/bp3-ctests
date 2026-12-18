@@ -1,0 +1,61 @@
+// Bol Processor BP3
+// Grammar saved as "-gr.robot_horse_pads". Date: 2026-12-18 06:58:53
+
+-se.robot_horse_pads
+-al.robot_horse
+-so.robot_horse
+-cs.Horse
+-in.robot_horse_pads
+-py.horse
+
+
+// The galloping horse of "-gr.robot_horse", ridden from the pads of a MIDI controller such as the Akai APC mini mk2. Output format "Real-time OSC", with START THE ROBOT. See https://bolprocessor.org/robot-horse/
+
+
+// "Non-stop improvize" is on in "-se.robot_horse_pads": each item is a phrase of 4 beats (2 seconds), made of the gait (first field), a movement of the head and a movement of the tail.
+
+
+// The interaction file "-in.robot_horse_pads" makes three groups of pads with "IN Choose ...". Pressing a pad sets its parameter to 127 and the other parameters of its group to 0. They are the weights of the rules below, so the next phrase uses the option of the pad:
+// - bottom row (pads 0 to 7): stand, walk, trot, canter, gallop, fast gallop, jump, rear (K11 to K18);
+// - second row (pads 8 to 10): head still, toss, neigh (K21 to K23);
+// - third row (pads 16 and 17): tail still, swish (K31 and K32).
+
+
+// Lights: add the controller as a MIDI output as well as an input. The pad of the option being heard is lit, a pad just pressed blinks until its option is heard (at the start of the next phrase), the other pads of each group are dimly lit.
+
+
+// The faders work as in "-gr.robot_horse": volume, pan and reverb of the sounds of the hoofs, head and tail.
+
+
+// At the start, the first option of each group is chosen: <K11=127> is the first weight with a positive value. The pads decide afterwards.
+
+RND
+gram#1[1] S --> {Gait, Head, Tail}
+
+
+-----
+
+RND
+gram#2[1] <K11=127> Gait --> stand _ _ _
+gram#2[2] <K12> Gait --> walk _ walk _
+gram#2[3] <K13> Gait --> trot trot trot trot
+gram#2[4] <K14> Gait --> canter canter canter canter
+gram#2[5] <K15> Gait --> gallop gallop gallop gallop
+gram#2[6] <K16> Gait --> _tempo(4/3) gallop gallop gallop gallop gallop gallop _tempo(1)
+gram#2[7] <K17> Gait --> gallop gallop jump _
+gram#2[8] <K18> Gait --> rear _ _ _
+
+
+-----
+
+RND
+gram#3[1] <K21=127> Head --> - - - -
+gram#3[2] <K22> Head --> toss _ toss _
+gram#3[3] <K23> Head --> neigh _ _ _
+
+
+-----
+
+RND
+gram#4[1] <K31=127> Tail --> - - - -
+gram#4[2] <K32> Tail --> swish _ _ _
