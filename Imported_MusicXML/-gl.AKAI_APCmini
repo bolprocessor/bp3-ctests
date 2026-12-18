@@ -1,0 +1,26 @@
+// Bol Processor BP3
+// Glossary file saved as "-gl.AKAI_APCmini". Date: 2026-12-18 12:00:00
+// This glossary names the numbers specific to the Akai APC mini mk2, so that interaction files ("-in") can use the names instead.
+// A grammar or data using it names it with a line '-gl.AKAI_APCmini' on top. Its interaction file may then write, e.g., "colour Green" instead of "colour 21", or "controller #Fader1" instead of "controller #48".
+// See https://bolprocessor.org/interactions-in-midi-and-csound/#groups-of-pads
+
+// Colours of the pads: velocity of the NoteOn lighting a pad (palette of 128 colours, listed in Akai's "APC mini mk2 Communications Protocol")
+Off --> 0
+White --> 3
+Red --> 5
+Orange --> 9
+Yellow --> 13
+Green --> 21
+Blue --> 45
+Magenta --> 53
+
+// Faders, from left to right: controller numbers on channel 1 (Fader9 is the master fader at the right)
+Fader1 --> 48
+Fader2 --> 49
+Fader3 --> 50
+Fader4 --> 51
+Fader5 --> 52
+Fader6 --> 53
+Fader7 --> 54
+Fader8 --> 55
+Fader9 --> 56

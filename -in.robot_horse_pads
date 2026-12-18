@@ -4,31 +4,31 @@
 
 // Groups of pads: pressing a pad sets its parameter to 127 and the other parameters of its group to 0
 // Pads are given by their key numbers (0 to 7 is the bottom row of the APC mini mk2, 8 to 15 the row above...)
-// The colour is the velocity sent to light the pad (APC mini mk2 palette: 21 green, 9 orange, 45 blue, 5 red, 13 yellow, 53 magenta)
+// The colour is the velocity sent to light the pad. Its names (Green, Orange, Blue...) are defined by the glossary "-gl.AKAI_APCmini", named on top of the grammar; numbers 0 to 127 are accepted too
 // Lights: add the controller as a MIDI output too. The pad of the option heard is lit, a pad just pressed blinks until its option is heard, the others are dim
 
-IN Choose K11 K12 K13 K14 K15 K16 K17 K18 = pads 0 to 7 channel 1 colour 21 // gait: stand, walk, trot, canter, gallop, fast gallop, jump, rear with a neigh
-IN Choose K21 K22 K23 = pads 8 to 10 channel 1 colour 9 // head: still, toss, neigh
-IN Choose K31 K32 = pads 16 to 17 channel 1 colour 45 // tail: still, swish
+IN Choose K11 K12 K13 K14 K15 K16 K17 K18 = pads 0 to 7 channel 1 colour Green // gait: stand, walk, trot, canter, gallop, fast gallop, jump, rear with a neigh
+IN Choose K21 K22 K23 = pads 8 to 10 channel 1 colour Orange // head: still, toss, neigh
+IN Choose K31 K32 = pads 16 to 17 channel 1 colour Blue // tail: still, swish
 
 // Faders, as in ‘-in.robot_horse’: value 90 leaves the volume unchanged, 127 is +12 dB, 0 is silence; pan and reverb 64 unchanged
-IN Volume instrument 6 = controller #48 channel 1 // hoofbeats: foreleftknee
-IN Volume instrument 8 = controller #48 channel 1 // hoofbeats: forerightknee
-IN Volume instrument 10 = controller #48 channel 1 // hoofbeats: hindlefthock
-IN Volume instrument 12 = controller #48 channel 1 // hoofbeats: hindrighthock
-IN Volume instrument 3 = controller #49 channel 1 // head: bridle bells and whinny
-IN Volume instrument 4 = controller #50 channel 1 // tail: swish
+IN Volume instrument 6 = controller #Fader1 channel 1 // hoofbeats: foreleftknee
+IN Volume instrument 8 = controller #Fader1 channel 1 // hoofbeats: forerightknee
+IN Volume instrument 10 = controller #Fader1 channel 1 // hoofbeats: hindlefthock
+IN Volume instrument 12 = controller #Fader1 channel 1 // hoofbeats: hindrighthock
+IN Volume instrument 3 = controller #Fader2 channel 1 // head: bridle bells and whinny
+IN Volume instrument 4 = controller #Fader3 channel 1 // tail: swish
 
-IN Pan instrument 6 = controller #51 channel 1 // hoofbeats: foreleftknee
-IN Pan instrument 8 = controller #51 channel 1 // hoofbeats: forerightknee
-IN Pan instrument 10 = controller #51 channel 1 // hoofbeats: hindlefthock
-IN Pan instrument 12 = controller #51 channel 1 // hoofbeats: hindrighthock
-IN Pan instrument 3 = controller #52 channel 1 // head: bridle bells and whinny
-IN Pan instrument 4 = controller #53 channel 1 // tail: swish
+IN Pan instrument 6 = controller #Fader4 channel 1 // hoofbeats: foreleftknee
+IN Pan instrument 8 = controller #Fader4 channel 1 // hoofbeats: forerightknee
+IN Pan instrument 10 = controller #Fader4 channel 1 // hoofbeats: hindlefthock
+IN Pan instrument 12 = controller #Fader4 channel 1 // hoofbeats: hindrighthock
+IN Pan instrument 3 = controller #Fader5 channel 1 // head: bridle bells and whinny
+IN Pan instrument 4 = controller #Fader6 channel 1 // tail: swish
 
-IN Reverb instrument 6 = controller #54 channel 1 // hoofbeats: foreleftknee
-IN Reverb instrument 8 = controller #54 channel 1 // hoofbeats: forerightknee
-IN Reverb instrument 10 = controller #54 channel 1 // hoofbeats: hindlefthock
-IN Reverb instrument 12 = controller #54 channel 1 // hoofbeats: hindrighthock
-IN Reverb instrument 3 = controller #55 channel 1 // head: bridle bells and whinny
-IN Reverb instrument 4 = controller #56 channel 1 // tail: swish
+IN Reverb instrument 6 = controller #Fader7 channel 1 // hoofbeats: foreleftknee
+IN Reverb instrument 8 = controller #Fader7 channel 1 // hoofbeats: forerightknee
+IN Reverb instrument 10 = controller #Fader7 channel 1 // hoofbeats: hindlefthock
+IN Reverb instrument 12 = controller #Fader7 channel 1 // hoofbeats: hindrighthock
+IN Reverb instrument 3 = controller #Fader8 channel 1 // head: bridle bells and whinny
+IN Reverb instrument 4 = controller #Fader9 channel 1 // tail: swish

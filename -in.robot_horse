@@ -6,25 +6,25 @@
 // Reverb: 64 leaves the reverb send unchanged, 127 sends 4 times more (+12 dB), 0 is dry
 // Several instruments may follow the same controller. A controller sends its value only when it moves: until then the volume is 90,
 // and the pan and reverb are those of the orchestra
-// The faders are #48 to #56 (Akai APC mini mk2): change them to those of your controller
+// The faders (Fader1 to Fader9 = controllers #48 to #56 of the Akai APC mini mk2) are named by the glossary "-gl.AKAI_APCmini", named on top of the grammar: change them to the numbers of your controller, or make a glossary for it
 
-IN Volume instrument 6 = controller #48 channel 1 // hoofbeats: foreleftknee
-IN Volume instrument 8 = controller #48 channel 1 // hoofbeats: forerightknee
-IN Volume instrument 10 = controller #48 channel 1 // hoofbeats: hindlefthock
-IN Volume instrument 12 = controller #48 channel 1 // hoofbeats: hindrighthock
-IN Volume instrument 3 = controller #49 channel 1 // head: bridle bells and whinny
-IN Volume instrument 4 = controller #50 channel 1 // tail: swish
+IN Volume instrument 6 = controller #Fader1 channel 1 // hoofbeats: foreleftknee
+IN Volume instrument 8 = controller #Fader1 channel 1 // hoofbeats: forerightknee
+IN Volume instrument 10 = controller #Fader1 channel 1 // hoofbeats: hindlefthock
+IN Volume instrument 12 = controller #Fader1 channel 1 // hoofbeats: hindrighthock
+IN Volume instrument 3 = controller #Fader2 channel 1 // head: bridle bells and whinny
+IN Volume instrument 4 = controller #Fader3 channel 1 // tail: swish
 
-IN Pan instrument 6 = controller #51 channel 1 // hoofbeats: foreleftknee
-IN Pan instrument 8 = controller #51 channel 1 // hoofbeats: forerightknee
-IN Pan instrument 10 = controller #51 channel 1 // hoofbeats: hindlefthock
-IN Pan instrument 12 = controller #51 channel 1 // hoofbeats: hindrighthock
-IN Pan instrument 3 = controller #52 channel 1 // head: bridle bells and whinny
-IN Pan instrument 4 = controller #53 channel 1 // tail: swish
+IN Pan instrument 6 = controller #Fader4 channel 1 // hoofbeats: foreleftknee
+IN Pan instrument 8 = controller #Fader4 channel 1 // hoofbeats: forerightknee
+IN Pan instrument 10 = controller #Fader4 channel 1 // hoofbeats: hindlefthock
+IN Pan instrument 12 = controller #Fader4 channel 1 // hoofbeats: hindrighthock
+IN Pan instrument 3 = controller #Fader5 channel 1 // head: bridle bells and whinny
+IN Pan instrument 4 = controller #Fader6 channel 1 // tail: swish
 
-IN Reverb instrument 6 = controller #54 channel 1 // hoofbeats: foreleftknee
-IN Reverb instrument 8 = controller #54 channel 1 // hoofbeats: forerightknee
-IN Reverb instrument 10 = controller #54 channel 1 // hoofbeats: hindlefthock
-IN Reverb instrument 12 = controller #54 channel 1 // hoofbeats: hindrighthock
-IN Reverb instrument 3 = controller #55 channel 1 // head: bridle bells and whinny
-IN Reverb instrument 4 = controller #56 channel 1 // tail: swish
+IN Reverb instrument 6 = controller #Fader7 channel 1 // hoofbeats: foreleftknee
+IN Reverb instrument 8 = controller #Fader7 channel 1 // hoofbeats: forerightknee
+IN Reverb instrument 10 = controller #Fader7 channel 1 // hoofbeats: hindlefthock
+IN Reverb instrument 12 = controller #Fader7 channel 1 // hoofbeats: hindrighthock
+IN Reverb instrument 3 = controller #Fader8 channel 1 // head: bridle bells and whinny
+IN Reverb instrument 4 = controller #Fader9 channel 1 // tail: swish
