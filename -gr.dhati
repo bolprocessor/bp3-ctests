@@ -1,20 +1,24 @@
 // Bol Processor BP3
-// Grammar saved as "-gr.dhati". Date: 2026-12-06 14:20:03
+// Grammar saved as "-gr.dhati". Date: 2026-12-21 09:40:44
 
 -se.dhati
 -al.dhati
+-cs.dhati
+-sc.dhati
 
 [This is a qa‘ida transfered from BP1 and modified using polymetric… ] 
 [ …structures] 
-[Use percussion sounds for bols and tones for notes.] 
-[e.g. I-46 Try on my D50] 
+[Bols are spoken: syllables of the Piper voice pratham (-cs.dhati, -sc.dhati), accents and intonation from _tala()] 
+[The syllables are distributed under licence CC BY-NC-SA 4.0: see csound_resources/bols_pratham/README.txt] 
+[Method: https://bolprocessor.org/speech-synthesis/] 
 [mm = 15] 
 
 RND
-gram#1[1] <0> S --> 4+4+4+4/4 {16,Qaida}
-gram#1[2] S --> 4+4+4+4/4 {16,Lahra,Qaida}
+gram#1[1] <0> S --> 4+4+4+4/4 _tala(x.4 2.4 0.4 3.4, 1/4) {16,Qaida}
+gram#1[2] S --> 4+4+4+4/4 _tala(x.4 2.4 0.4 3.4, 1/4) {16,Lahra,Qaida}
 gram#1[3] S <-- Qaida
 gram#1[4] <1> Qaida <-> (=+ S64 ;)
+
 
 -------------------------------------------------------------
 
@@ -44,6 +48,7 @@ gram#2 [22] <40> S32 <-> * (=+ N14 ) O18
 gram#2 [23] <100> S34 <-> O34
 gram#2 [24] <100> S34 <-> * (= N18 +) + S16
 gram#2 [25] <5> S16 <-> {16,+ A16 O16 ;}
+
 
 -------------------------------------------------------------
 
@@ -86,6 +91,7 @@ gram#3 [35] <100> LEFT O18 ; <-> V10 A8 ;
 gram#3 [36] <100> LEFT O16 ; <-> V8 A8 ;
 gram#3 [37] <100> LEFT + O16 ; <-> + A16 ;
 
+
 -------------------------------------------------------------
 
 LIN
@@ -100,6 +106,7 @@ gram#4 [8] <100> V12 <-> V V V10
 gram#4 [9] <100> V10 <-> V V V8
 gram#4 [10] <100> V8 <-> V V V6
 gram#4 [11] <100> V6 <-> V V V V V V
+
 
 -------------------------------------------------------------
 
@@ -150,6 +157,7 @@ gram#5 [43] <100> V V V V V V V V <-> dhatidhageteenakena
 gram#5 [44] <100> V V V V V V V V A8 <-> dhatrktdhatidhatrkt A8
 gram#5 [45] <100> V V V V V V V V A'8 <-> dhatrktdhatidhatrkt A'8
 
+
 -------------------------------------------------------------
 
 ORD
@@ -171,6 +179,7 @@ gram#6 [15] LEFT + A16-2 <-> +dhatidhagenadhatrktdhatidhagedheena
 gram#6 [16] LEFT + A'16-2 #ke <-> +dhatidhagenadhatrktdhatidhageteena #ke
 gram#6 [17] LEFT + A16 <-> +dhatidhagenadhatrktdhatidhagedheenagena
 gram#6 [18] LEFT + A'16 <-> +dhatidhagenadhatrktdhatidhageteenakena
+
 
 -------------------------------------------------------------
 
