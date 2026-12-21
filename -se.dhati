@@ -1,5 +1,5 @@
 {
-    "header": "\/\/ Bol Processor BP3\n\/\/ Settings file saved as '-se.dhati'. Date: 2026-11-13 20:10:37 20NovGMT",
+    "header": "\/\/ Bol Processor BP3\n\/\/ Settings file saved as '-se.dhati'. Date: 2026-12-21 11:01:19 11DecGMT",
     "Quantization": {
         "name": "Quantization",
         "value": "10",
@@ -156,6 +156,12 @@
         "unit": "",
         "boolean": "0"
     },
+    "StartFromOne": {
+        "name": "Number beats from\u00a01",
+        "value": "0",
+        "unit": "in the graphics (otherwise from 0)",
+        "boolean": "1"
+    },
     "DisplayProduce": {
         "name": "Display production",
         "value": "0",
@@ -194,7 +200,7 @@
     },
     "Improvize": {
         "name": "Non-stop improvize",
-        "value": "0",
+        "value": "1",
         "unit": "",
         "boolean": "1"
     },
@@ -348,12 +354,6 @@
         "unit": "(not implemented)",
         "boolean": "1"
     },
-    "IgnoreFields": {
-        "name": "Ignore field separators",
-        "value": "0",
-        "unit": "Unchecked by default, not advised",
-        "boolean": "1"
-    },
     "TraceZouleb": {
         "name": "Trace serial tools Zouleb()",
         "value": "0",
@@ -490,6 +490,12 @@
         "name": "Trace item #",
         "value": "0",
         "unit": "(0 for none)",
+        "boolean": "0"
+    },
+    "MaxOutputFileSize": {
+        "name": "Max output file size",
+        "value": "500",
+        "unit": "MB (deft 500, at least 1). Work stops when a MIDI file, Csound score, event list, data or trace file reaches this size",
         "boolean": "0"
     },
     "UrlToPush": {
