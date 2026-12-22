@@ -1,5 +1,5 @@
 // Bol Processor BP3
-// Data saved as "-da.GuitarStudyAm". Date: 2026-12-22 15:11:54
+// Data saved as "-da.GuitarStudyAm". Date: 2026-12-22 16:24:14
 
 -cs.0-default
 -se.GuitarStudyAm
@@ -9,7 +9,7 @@
 
 // A short study for classical guitar in A minor, 3/4, in the manner of Carcassi or Sor.
 // Instrument: "guitar" (instrument 7) of -cs.0-default (acoustic guitar by commuted waveguide synthesis, orchestra 0-default.orc). Choose the output format "Csound score", "real-time Csound" or "real-time SuperCollider".
-// In MIDI it plays with the General MIDI program 25 (nylon-string guitar).
+// In MIDI it plays with the General MIDI program 25 (AcousticStringGuitar).
 // The beat is an eighth note (144 per minute, so a quarter note = 72).
 // Each measure is 6 eighths. Three voices in one polymetric expression:
 // 1) melody (upper voice), 2) arpeggiated accompaniment, 3) bass, a dotted half per measure.
