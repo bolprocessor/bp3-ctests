@@ -1,0 +1,130 @@
+// Bol Processor BP3
+// Grammar saved as "-gr.Euclidean_flags". Date: 2026-12-23 14:08:40
+
+-se.Euclidean_rhythms
+-gl.GeneralMIDI
+
+
+// Any Euclidean rhythm E(k,n), computed with flags: k strokes spread as evenly as possible over n pulses, starting on the same stroke as Bjorklund's algorithm. See "-gr.Euclidean_rhythms" for examples and Bjorklund's algorithm.
+
+
+// Choose the rhythm in INIT: K1 = k strokes, K2 = n pulses (0 ≤ k ≤ n, n ≥ 1), K3 = number of cycles played (at least 1). E(3,8) is the tresillo, E(5,8) the cinquillo, E(7,12) the bell of West Africa, E(5,16) is close to the bossa nova, E(2,5), E(4,9), E(5,12), E(7,16)... are listed by Toussaint (2005).
+
+
+// Method: Bjorklund's algorithm is a recursion. If n - k ≤ 1, E(k,n) is k strokes followed by n - k rests. Otherwise E(k,n) is a smaller Euclidean rhythm in which each stroke and each rest is replaced by a group:
+// - if k ≤ n - k: E(k,n) = σ1(E(k, n-k)), where σ1 replaces x with x. and keeps .
+// - if k > n - k: E(k,n) = σ2(E(n-k, k)), where σ2 replaces x with x. and . with x
+// Example: E(5,8) = σ2(E(3,5)), E(3,5) = σ2(E(2,3)), E(2,3) = xx. (n - k = 1). σ2(xx.) = x.x.x, σ2(x.x.x) = x.xx.xx. (the cinquillo)
+
+
+// Flags 'a' and 'b' hold the numbers of strokes and rests, starting with a = k, b = n - k. Each step of Euclid's algorithm (subgrammar #3) changes them and writes a marker, Mark1 for σ1 or Mark2 for σ2, from left to right. When b ≤ 1, the last pair gives the shortest rhythm: a strokes X, b rests O, repeated for each cycle.
+
+
+// Each marker then moves right through the rhythm (subgrammar #4), replacing every X or O it passes with its group, until it reaches End. A marker can't pass the marker on its right, so the markers are applied from the last one written to the first, as the recursion requires. The order in which rules are chosen doesn't change the result.
+
+
+// Flags can be compared with other flags, and set to their values, but only numbers can be added to them. So subtractions such as b - a are made one unit at a time, with the counter 't'.
+
+
+// The result is that of Bjorklund's algorithm (the method was compared with it by a program for every k ≤ n ≤ 64, and this grammar for every k ≤ n ≤ 20): E(3,8) = x..x..x., E(5,8) = x.xx.xx., E(7,12) = x.xx.x.xx.x., E(5,16) = x..x..x..x..x..., E(2,5) = x.x..
+
+
+// The rhythm is played on claves over closed hi-hat pulses, on channel 10 (General MIDI percussion), with the names of "-gl.GeneralMIDI". 6 pulses per second at the metronome of 60 beats per minute of "-se.Euclidean_rhythms".
+
+
+// This grammar was created by Claude Opus 5.5 on 23 December 2026. Read: https://bolprocessor.org/euclidean-rhythms/
+
+INIT:
+Set parameter K1 = 5
+Set parameter K2 = 8
+Set parameter K3 = 4
+
+ORD
+
+gram#1[1] S --> _chan(10) _tempo(6) {_vel(110) Rhythm End, _vel(40) Pulses} /k = K1/ /n = K2/ /cycles = K3/
+
+
+-----
+
+ORD
+
+
+// k > n is not a rhythm: only the hi-hat is played, n pulses per cycle
+
+gram#2[1] /k > n/ /n > 0/ Rhythm --> /hcycles = cycles/ /hleft = n/
+gram#2[2] /k ≤ n/ /n > 0/ Rhythm --> Start /a = k/ /b = n/ /t = k/ /hcycles = cycles/ /hleft = n/
+
+
+-----
+
+RND
+
+
+// The conditions of the rules of each variable exclude each other, so only one of them is a candidate at each step.
+
+
+// Start: b = n - k
+
+gram#3[1] /t > 0/ Start --> Start /b - 1/ /t - 1/
+gram#3[2] /t = 0/ Start --> Euclid
+
+
+// Euclid's algorithm. k ≤ n - k: b becomes b - a, marker Mark1
+
+gram#3[3] /a > 0/ /b > 1/ /a ≤ b/ Euclid --> Mark1 Less /t = a/
+gram#3[4] /t > 0/ Less --> Less /b - 1/ /t - 1/
+gram#3[5] /t = 0/ Less --> Euclid
+
+
+// k > n - k: a becomes b, b becomes a - b, marker Mark2
+
+gram#3[6] /a > 0/ /b > 1/ /a > b/ Euclid --> Mark2 Swap /t = 0/
+gram#3[7] /b > 0/ Swap --> Swap /a - 1/ /b - 1/ /t + 1/
+gram#3[8] /b = 0/ Swap --> Euclid /b = a/ /a = t/
+
+
+// End of the algorithm (b ≤ 1, or k = 0): write a strokes and b rests for each cycle
+
+gram#3[9] /a = 0/ Euclid --> Cycle /left = cycles/
+gram#3[10] /b ≤ 1/ Euclid --> Cycle /left = cycles/
+gram#3[11] /left > 0/ Cycle --> Strokes /sa = a/ /sb = b/ /left - 1/
+gram#3[12] /sa > 0/ Strokes --> X Strokes /sa - 1/
+gram#3[13] /sa = 0/ Strokes --> Rests
+gram#3[14] /sb > 0/ Rests --> O Rests /sb - 1/
+gram#3[15] /sb = 0/ Rests --> Cycle
+gram#3[16] /left = 0/ Cycle -->
+
+
+// The hi-hat plays every pulse of every cycle
+
+gram#3[17] /hleft > 0/ Pulses --> H Pulses /hleft - 1/
+gram#3[18] /hleft = 0/ /hcycles > 1/ Pulses --> Pulses /hleft = n/ /hcycles - 1/
+gram#3[19] /hleft = 0/ /hcycles = 1/ Pulses -->
+
+
+-----
+
+RND
+
+
+// The markers move right, replacing each stroke X or rest O with its group
+
+gram#4[1] Mark1 X --> X O Mark1
+gram#4[2] Mark1 O --> O Mark1
+gram#4[3] Mark2 X --> X O Mark2
+gram#4[4] Mark2 O --> X Mark2
+gram#4[5] Mark1 End --> End
+gram#4[6] Mark2 End --> End
+
+
+-----
+
+RND
+
+
+// Sounds (General MIDI percussion, names defined in "-gl.GeneralMIDI")
+
+gram#5[1] X --> Claves
+gram#5[2] O --> -
+gram#5[3] H --> ClosedHiHat
+gram#5[4] End -->

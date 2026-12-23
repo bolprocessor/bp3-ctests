@@ -1,0 +1,108 @@
+// Bol Processor BP3
+// Grammar saved as "-gr.Euclidean_rhythms". Date: 2026-12-23 14:08:28
+
+-se.Euclidean_rhythms
+-gl.GeneralMIDI
+
+
+// Euclidean rhythms. A Euclidean rhythm E(k,n) spreads k strokes as evenly as possible over n pulses. Bjorklund (2003) found this rule for spacing the pulses of a particle accelerator (SNS, Los Alamos). Toussaint (2005, "The Euclidean Algorithm Generates Traditional Musical Rhythms") showed that it gives many traditional rhythms.
+
+
+// Bjorklund's algorithm. Write k strokes [x] followed by n-k rests [.] . Then repeatedly append one group from the end to each group at the start, until at most one group is left over. The final groups have only two sizes. E(3,8): [x] [x] [x] [.] [.] [.] [.] [.] → [x.] [x.] [x.] [.] [.] → [x..] [x..] [x.] = x..x..x. (3+3+2)
+
+
+// This grammar runs the algorithm backwards: each rule of subgrammar #3 undoes one step, splitting a group into the two groups it was made of. Its variables are these groups: A = [x.] , B = [x..] , C = [x.x] , D = [x.xx.] . X is a stroke, O a rest.
+
+
+// The piece plays each rhythm on claves, over soft closed hi-hat pulses, on channel 10 (General MIDI percussion), with the names of "-gl.GeneralMIDI". It plays 6 pulses per second at the metronome of 60 beats per minute of "-se.Euclidean_rhythms".
+// 1. Tresillo E(3,8) = x..x..x. (Cuban music, Elvis Presley's "Hound Dog")
+// 2. Cinquillo E(5,8) = x.xx.xx.
+// 3. Bell of West Africa E(7,12) = x.xx.x.xx.x.
+// 4. E(5,16) = x..x..x..x..x... (close to the bossa nova)
+// 5. Son clave x..x..x...x.x... on a wood block. Its groups have three sizes (3+3+4+2+4), so it is NOT Euclidean.
+// 6. E(5,16) on claves and the son clave on the wood block together: only the fourth stroke differs (pulse 9 against pulse 10).
+// 7. Dembow of reggaeton: bass drum on x...x..., snare on ...x..x., claves softly on the tresillo. Bass drum and snare together start at the strokes of the tresillo (0, 3, 6) plus the bass drum at pulse 4.
+
+
+// Every Euclidean rhythm keeps that property when rotated: x.x..x.. (3+2+3, a rotation of the tresillo) is Euclidean too.
+
+
+// This grammar was created by Claude Opus 5.5 on 23 December 2026. Read: https://bolprocessor.org/euclidean-rhythms/
+
+ORD
+
+gram#1[1] S --> _chan(10) _tempo(6) Tresillo Gap Cinquillo Gap Bell Gap Bossa Gap Clave Gap Compare Gap Dembow
+
+
+-----
+
+ORD
+
+gram#2[1] Tresillo --> {_vel(110) E38 E38 E38 E38, _vel(40) P8 P8 P8 P8}
+gram#2[2] Cinquillo --> {_vel(110) E58 E58 E58 E58, _vel(40) P8 P8 P8 P8}
+gram#2[3] Bell --> {_vel(110) E712 E712 E712, _vel(40) P12 P12 P12}
+gram#2[4] Bossa --> {_vel(110) E516 E516, _vel(40) P16 P16}
+gram#2[5] Clave --> {_vel(110) SonClave SonClave, _vel(40) P16 P16}
+gram#2[6] Compare --> {_vel(100) E516 E516 E516 E516, _vel(100) SonClave SonClave SonClave SonClave, _vel(40) P16 P16 P16 P16}
+gram#2[7] Dembow --> {_vel(120) Kick Kick Kick Kick Kick Kick Kick Kick, _vel(100) Snare Snare Snare Snare Snare Snare Snare Snare, _vel(55) E38 E38 E38 E38 E38 E38 E38 E38, _vel(40) P8 P8 P8 P8 P8 P8 P8 P8}
+
+
+-----
+
+RND
+
+
+// The final groups of Bjorklund's algorithm
+// E(3,8): 3 strokes, 5 rests → [x.] ×3 [.] ×2 → [x..] ×2 [x.] 
+
+gram#3[1] E38 --> B B A
+
+
+// E(5,8): 5 strokes, 3 rests → [x.] ×3 [x] ×2 → [x.x] ×2 [x.] 
+
+gram#3[2] E58 --> C C A
+
+
+// E(7,12): 7 strokes, 5 rests → [x.] ×5 [x] ×2 → [x.x] ×2 [x.] ×3 → [x.xx.] ×2 [x.] 
+
+gram#3[3] E712 --> D D A
+
+
+// E(5,16): 5 strokes, 11 rests → [x.] ×5 [.] ×6 → [x..] ×5 [.] 
+
+gram#3[4] E516 --> B B B B B O
+
+
+// Each group is the sum of two groups of the step before
+
+gram#3[5] D --> C A
+gram#3[6] C --> A X
+gram#3[7] B --> A O
+gram#3[8] A --> X O
+
+
+// The son clave can't be written with two sizes of groups: 3+3+4+2+4
+
+gram#3[9] SonClave --> Y O O Y O O Y O O O Y O Y O O O
+
+gram#3[10] Kick --> K O O O K O O O
+gram#3[11] Snare --> O O O N O O N O
+gram#3[12] P8 --> H H H H H H H H
+gram#3[13] P12 --> H H H H H H H H H H H H
+gram#3[14] P16 --> H H H H H H H H H H H H H H H H
+gram#3[15] Gap --> - - - - - - - -
+
+
+-----
+
+RND
+
+
+// Sounds (General MIDI percussion, names defined in "-gl.GeneralMIDI")
+
+gram#4[1] X --> Claves
+gram#4[2] Y --> HiWoodBlock
+gram#4[3] O --> -
+gram#4[4] H --> ClosedHiHat
+gram#4[5] K --> BassDrum1
+gram#4[6] N --> AcousticSnare
