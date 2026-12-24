@@ -6,7 +6,7 @@
 
 // This is the first cycle of the famous Gitam "Sri Gananaada" in raga "Malahari"
 
-RND
+ORD
 gram#1[1] S --> Sri Ga Na Naa Da
 
 gram#1[2] Sri --> {2, StartSlide StartPull sa3 _ Pull0 Slide0 _ Pull2 Slide5 _ Pull0 _ Pull2 _ Pull0 Slide5 _ Slide7 _ _ _ _ _ StopSlide StopPull}

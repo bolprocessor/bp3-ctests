@@ -36,7 +36,7 @@
 
 // At the start, the horse stands still, with its head and tail still: <K11=127>, <K21=127> and <K31=127> are the first weights of their groups with a positive value, and the interaction file sets the other weights of each group to 0 until a pad is pressed.
 
-RND
+ORD
 gram#1[1] S --> {Gait, Head, Tail}
 
 

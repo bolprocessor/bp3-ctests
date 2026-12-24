@@ -110,7 +110,7 @@ gram#8[19] Q2 --> Q23
 
 ---------------------------
 
-RND
+ORD
 gram#9[1] R1 --> lambda
 gram#9[2] R2 --> lambda
 

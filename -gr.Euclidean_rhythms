@@ -1,5 +1,5 @@
 // Bol Processor BP3
-// Grammar saved as "-gr.Euclidean_rhythms". Date: 2026-12-23 14:08:28
+// Grammar saved as "-gr.Euclidean_rhythms". Date: 2026-12-24 08:33:29
 
 -se.Euclidean_rhythms
 -gl.GeneralMIDI
@@ -49,7 +49,7 @@ gram#2[7] Dembow --> {_vel(120) Kick Kick Kick Kick Kick Kick Kick Kick, _vel(10
 
 -----
 
-RND
+ORD
 
 
 // The final groups of Bjorklund's algorithm
@@ -95,7 +95,7 @@ gram#3[15] Gap --> - - - - - - - -
 
 -----
 
-RND
+ORD
 
 
 // Sounds (General MIDI percussion, names defined in "-gl.GeneralMIDI")

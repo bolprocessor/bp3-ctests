@@ -1,5 +1,5 @@
 // Bol Processor BP3
-// Grammar saved as "-gr.Euclidean_flags". Date: 2026-12-23 14:08:40
+// Grammar saved as "-gr.Euclidean_flags". Date: 2026-12-24 08:32:28
 
 -se.Euclidean_rhythms
 -gl.GeneralMIDI
@@ -57,10 +57,10 @@ gram#2[2] /k ≤ n/ /n > 0/ Rhythm --> Start /a = k/ /b = n/ /t = k/ /hcycles = 
 
 -----
 
-RND
+ORD
 
 
-// The conditions of the rules of each variable exclude each other, so only one of them is a candidate at each step.
+// Like every subgrammar except SUB1, this ORD subgrammar is applied until no rule is a candidate. At each step the first candidate rule is applied, even one applied before, so these rules make loops. The conditions of the rules of each variable exclude each other, so only one of them is a candidate at each step.
 
 
 // Start: b = n - k
@@ -104,7 +104,7 @@ gram#3[19] /hleft = 0/ /hcycles = 1/ Pulses -->
 
 -----
 
-RND
+ORD
 
 
 // The markers move right, replacing each stroke X or rest O with its group
@@ -119,7 +119,7 @@ gram#4[6] Mark2 End --> End
 
 -----
 
-RND
+ORD
 
 
 // Sounds (General MIDI percussion, names defined in "-gl.GeneralMIDI")
