@@ -100,7 +100,7 @@ i1 4.000 1.000 8.04 64.000 64.000 0.000 0.000 0.000 0.000 ; E4
 // instrument may be invoked several times simultaneously.
 // (More on this problem in ?-da.tryStrikeMode?)
 
-_ins(The default) {_volume(30) C5 D5 E5 F5,_volume(20) G5 D5 C6}
+_ins(The_default) {_volume(30) C5 D5 E5 F5,_volume(20) G5 D5 C6}
 
 i1 0.000 1.000 9.00 30.000 30.000 0.000 0.000 0.000 0.000 ; C5
 i1 0.000 1.333 9.07 20.000 20.000 0.000 0.000 0.000 0.000 ; G5
@@ -207,13 +207,13 @@ i3 7.000 1.000 880.000 2047.875 0.000 111.125 127.000 0.000 0.000 0.000 0.000 0.
 // Here is a simple example with pitchbend. Both notations yield the same score.
 // You can play this score using the demo orchestra "BP2test.orc". (Doesn't sound great!)
 
-_ins(The default) _pitchcont _pitchbend(0) D4__ _pitchbend(16383) E4_ _pitchbend(0)___
+_ins(The_default) _pitchcont _pitchbend(0) D4__ _pitchbend(16383) E4_ _pitchbend(0)___
 
 i1 0.000 3.000 8.02 64.000 64.000 0.000 -200.000 200.000 0.000 ; D4
 f101 3.000 256 -7 200.000 102 -200.000 154 -200.000
 i1 3.000 5.000 8.04 64.000 64.000 0.000 200.000 -200.000 101.000 ; E4
 
-_ins(The default) _pitchrange(200) _pitchcont _pitchbend(-200) D4__ _pitchbend(+200) E4_ _pitchbend(-200)___
+_ins(The_default) _pitchrange(200) _pitchcont _pitchbend(-200) D4__ _pitchbend(+200) E4_ _pitchbend(-200)___
 
 i1 0.000 3.000 8.02 64.000 64.000 0.000 -200.000 200.000 0.000 ; D4
 f101 3.000 256 -7 200.000 102 -200.000 154 -200.000

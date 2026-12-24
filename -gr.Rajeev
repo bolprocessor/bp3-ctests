@@ -1,13 +1,15 @@
 // Bol Processor BP3
-// Grammar saved as "-gr.Rajeev". Date: 2026-12-23 07:57:41
+// Grammar saved as "-gr.Rajeev". Date: 2026-12-24 14:27:20
 
 // Date: Mer 8 Nov 1995 -- 18:53
 
 
 -se.Rajeev
+-to.raga
+-cs.0-default
 
 ORD
-gram#1[1] S --> _script(Wait for space) {_ins(synth_brass) Melody, _ins(guitar) Drone Drone Drone Drone Drone Drone Drone Drone Drone Drone Drone Drone Drone Drone} {sa6______- , {sa4,ma4,sa5} ma3}
+gram#1[1] S --> _script(Wait for space) _scale(Dha3_murcchana,0) {_ins(synth_brass) Melody, _ins(guitar) Drone Drone Drone Drone Drone Drone Drone Drone Drone Drone Drone Drone Drone Drone} {sa6______- , {sa4,ma4,sa5} ma3}
 
 gram#1[2] Melody --> A B C D A B C D E F G
 
