@@ -1,5 +1,5 @@
 {
-    "header": "\/\/ Bol Processor BP3\n\/\/ Settings file saved as '-se.dhadhatite'. Date: 2026-11-13 20:23:14 20NovGMT",
+    "header": "\/\/ Bol Processor BP3\n\/\/ Settings file saved as '-se.dhadhatite'. Date: 2026-12-26 14:23:21 14DecGMT",
     "Quantization": {
         "name": "Quantization",
         "value": "10",
@@ -156,6 +156,12 @@
         "unit": "",
         "boolean": "0"
     },
+    "StartFromOne": {
+        "name": "Number beats from\u00a01",
+        "value": "0",
+        "unit": "in the graphics (otherwise from 0)",
+        "boolean": "1"
+    },
     "DisplayProduce": {
         "name": "Display production",
         "value": "0",
@@ -178,12 +184,6 @@
         "name": "Expand expressions",
         "value": "1",
         "unit": "in Bol Processor score output (may be very long)",
-        "boolean": "1"
-    },
-    "SplitLines": {
-        "name": "Add lines between items",
-        "value": "1",
-        "unit": "",
         "boolean": "1"
     },
     "CsoundTrace": {
@@ -346,12 +346,6 @@
         "name": "Time setting step",
         "value": "0",
         "unit": "(not implemented)",
-        "boolean": "1"
-    },
-    "IgnoreFields": {
-        "name": "Ignore field separators",
-        "value": "0",
-        "unit": "Unchecked by default, not advised",
         "boolean": "1"
     },
     "TraceZouleb": {
