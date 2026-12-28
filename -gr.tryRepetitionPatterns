@@ -1,0 +1,54 @@
+// Bol Processor BP3
+// Grammar saved as "-gr.tryRepetitionPatterns". Date: 2026-12-28 14:45:37
+
+-se.tryRepetitionPatterns
+-al.tryRepetitionPatterns
+
+
+// This grammar shows how a phrase is repeated, exactly or with a transformation.
+// (= A) is the master: the phrase A, whose notes are chosen at random by subgrammar #3.
+// (: A) is a slave: a copy of the master, whatever notes have been chosen.
+// A label before (: A) transforms the copy. Labels are defined in "-al.tryRepetitionPatterns":
+// * replaces E, A, B with Eb, Ab, Bb: from major to minor
+// UP replaces each note with the next one of the scale of C major
+
+
+// Read: https://bolprocessor.org/repetitions-and-homomorphisms/
+
+ORD
+gram#1[1] S --> Independent Gap Same Gap Minor Gap Sequence Gap Alternate Gap Nested Gap Canon
+
+
+-----
+
+ORD
+gram#2[1] Independent --> A A
+gram#2[2] Same --> (= A)(: A)
+gram#2[3] Minor --> (= A) * (: A)
+gram#2[4] Sequence --> (= A) UP (: A) UP UP (: A)
+gram#2[5] Alternate --> (= A)(= B)(: A) * (: B)
+gram#2[6] Nested --> (= Pair) * (: Pair)
+gram#2[7] Pair --> (= A) UP (: A)
+gram#2[8] Canon --> {(= A) - -, - - _transpose(-12) (: A)}
+
+
+-----
+
+
+// Every phrase is made of two cells, chosen at random
+
+RND
+gram#3[1] A --> Cell Cell
+gram#3[2] B --> Cell Cell
+gram#3[3] Cell --> C4 E4
+gram#3[4] Cell --> E4 G4
+gram#3[5] Cell --> G4 E4
+gram#3[6] Cell --> A4 G4
+gram#3[7] Cell --> {1, C4 D4} E4
+gram#3[8] Cell --> {1, G4 F4} E4
+
+
+-----
+
+ORD
+gram#4[1] Gap --> - -

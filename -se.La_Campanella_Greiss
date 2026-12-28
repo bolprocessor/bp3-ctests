@@ -1,5 +1,5 @@
 {
-    "header": "\/\/ Bol Processor BP3\n\/\/ Settings file saved as '-se.La_Campanella_Greiss'. Date: 2026-12-03 09:17:56 9DecGMT",
+    "header": "\/\/ Bol Processor BP3\n\/\/ Settings file saved as '-se.La_Campanella_Greiss'. Date: 2026-12-27 15:25:30 15DecGMT",
     "Quantization": {
         "name": "Quantization",
         "value": "10",
@@ -184,12 +184,6 @@
         "name": "Expand expressions",
         "value": "0",
         "unit": "in Bol Processor score output (may be very long)",
-        "boolean": "1"
-    },
-    "SplitLines": {
-        "name": "Add lines between items",
-        "value": "0",
-        "unit": "",
         "boolean": "1"
     },
     "CsoundTrace": {

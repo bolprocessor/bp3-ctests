@@ -1,0 +1,11 @@
+// Bol Processor BP3
+// Alphabet file saved as "-al.tryRepetitionPatterns". Date: 2026-12-28
+
+*
+E4 --> Eb4
+A4 --> Ab4
+B4 --> Bb4
+E5 --> Eb5
+----------
+UP
+C4 --> D4 --> E4 --> F4 --> G4 --> A4 --> B4 --> C5 --> D5 --> E5
