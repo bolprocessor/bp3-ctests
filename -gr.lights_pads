@@ -1,0 +1,48 @@
+// Bol Processor BP3
+// Grammar saved as "-gr.lights_pads". Date: 2026-12-29 13:35:27
+
+-se.lights_pads
+-al.stage
+-li.stage
+-in.lights_pads
+-gl.AKAI_APCmini
+
+
+// Music with lights (DMX512), played with the faders and pads of a MIDI controller such as the Akai APC mini mk2. The lamps and cues are those of "-gr.lights".
+// Choose a real-time format. "Non-stop improvize" is on: click STOP to end the performance.
+
+
+// The interaction file "-in.lights_pads" gives:
+// - faders 1 to 3: level of the front, side and back lamps, fader 9: level of all lamps;
+// - faders 4 to 6: volume, reverb and panoramic of the piano, in real-time Csound and SuperCollider;
+// - bottom row of pads: 0 to 3 play a cue at once, 7 is the blackout;
+// - second row: pads 8 to 10 choose the next phrases (steady, chase, triplets), pad 11 takes one of them at random for each phrase.
+//   K1 to K4 are the weights of the rules of gram#2. Pad 11 is chosen at the start: K4 is the first with a positive initial value (without "=0", K1 would be 127).
+
+ORD
+gram#1[1] S --> Phrase
+
+
+-----
+
+RND
+gram#2[1] <K1=0> Phrase --> Steady
+gram#2[2] <K2=0> Phrase --> Chase
+gram#2[3] <K3=0> Phrase --> Triplets
+gram#2[4] <K4=127> Phrase --> Any
+
+
+-----
+
+RND
+gram#3[1] Any --> Steady
+gram#3[2] Any --> Chase
+gram#3[3] Any --> Triplets
+
+
+-----
+
+ORD
+gram#4[1] Steady --> {4, C3 G3 C4 G3, sunrise}
+gram#4[2] Chase --> {4, C4 E4 G4 E4, flash - flash -, leftside rightside leftside rightside}
+gram#4[3] Triplets --> {4, C4 D4 E4 F4 G4 A4, flash flash flash flash flash flash, pulse}

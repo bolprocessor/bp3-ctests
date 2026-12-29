@@ -1,0 +1,30 @@
+// Bol Processor BP3
+// Lights: cues sent to a lighting desk (or a program such as QLC+) which has its own cues and lamps
+
+// "osc" lines are sent to the address typed in the settings of the line "Lights", below the MIDI ports.
+// The addresses below are only examples: write those that your desk expects, for instance
+//    0% osc /eos/cue/1/12/fire              ETC Eos: cue 12 of list 1
+//    0% osc /cmd "Go+ Exec 402"             grandMA3
+//    0% msc go 12 list 1                    MIDI Show Control, sent to the MIDI outputs
+
+Cue opening
+0% osc /lights/cue 1
+
+Cue verse
+0% osc /lights/cue 2
+
+Cue refrain
+0% osc /lights/cue 3
+
+// As a button: pressed at the start of the object, released at its end
+Cue flash
+0% osc /lights/flash 1.0
+100% osc /lights/flash 0.0
+
+Cue ending
+0% osc /lights/cue 4
+
+// Transport. "end" is the end of the performance or STOP
+On pause osc /lights/pause 1
+On continue osc /lights/pause 0
+On end osc /lights/cue 0

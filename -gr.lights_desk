@@ -1,0 +1,22 @@
+// Bol Processor BP3
+// Grammar saved as "-gr.lights_desk". Date: 2026-12-29 15:30:00
+
+-se.lights
+-al.desk
+-li.desk
+
+
+// Music triggering the cues of a lighting desk by OSC. The desk (or program) holds the lamps and their levels: "-li.desk" only tells which message to send.
+// Choose a real-time format, then type the address of the desk in the settings of the line "Lights", below the MIDI ports.
+
+ORD
+gram#1[1] S --> Opening Verse Refrain Verse Refrain Ending
+
+
+-----
+
+ORD
+gram#2[1] Opening --> {4, C3 G3 C4 _, opening}
+gram#2[2] Verse --> {4, C4 E4 G4 E4, verse}
+gram#2[3] Refrain --> {4, C4 D4 E4 F4 G4 A4, refrain, flash - - flash - -}
+gram#2[4] Ending --> {4, C5 G4 C4 _, ending}

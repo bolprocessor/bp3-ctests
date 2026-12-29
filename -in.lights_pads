@@ -1,0 +1,28 @@
+// Bol Processor BP3
+// MIDI interaction file saved as "-in.lights_pads". Date: 2026-12-29 13:10:00
+// This interaction file is used with ‘-gr.lights_pads’: faders and pads of an Akai APC mini mk2 (or another controller) acting on the lights of "-li.stage" and on the sound
+// The names Fader1, Red, White... are defined by the glossary "-gl.AKAI_APCmini", named on top of the grammar; numbers are accepted too
+
+// Faders: level of the lamps, from dark (0) to the levels written in the cues (127)
+IN Light all = controller #Fader9 channel 1 // all lamps
+IN Light front = controller #Fader1 channel 1 // front
+IN Light sides = controller #Fader2 channel 1 // left and right
+IN Light back = controller #Fader3 channel 1 // back
+
+// Faders: sound of instrument 1 (the piano) in real-time Csound and SuperCollider
+// Volume: 90 leaves it unchanged, 127 is +12 dB, 0 is silence. Reverb: 64 unchanged, 0 is dry. Pan: 64 unchanged, 0 is left, 127 is right
+IN Volume instrument 1 = controller #Fader4 channel 1 // piano
+IN Reverb instrument 1 = controller #Fader5 channel 1 // piano
+IN Pan instrument 1 = controller #Fader6 channel 1 // piano
+
+// Blackout: press the pad again to get the lights back
+IN Blackout = pad 7 channel 1 colour Red
+
+// Cues played at once by a pad, whatever the score does
+IN Cue flash = pad 0 channel 1 colour White duration 250 ms
+IN Cue pulse = pad 1 channel 1 colour Yellow duration 4 s
+IN Cue sunrise = pad 2 channel 1 colour Orange duration 8 s
+IN Cue sunset = pad 3 channel 1 colour Magenta duration 4 s
+
+// Cues of the next phrases of the score, by the weights of the rules
+IN Choose K1 K2 K3 K4 = pads 8 to 11 channel 1 colour Green // phrases: steady, chase, triplets, any

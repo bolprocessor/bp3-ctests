@@ -1,0 +1,45 @@
+// Bol Processor BP3
+// Lights: description of the lamps (DMX512) and of their cues
+
+// A fixture is a lamp: its universe, its first DMX channel, then the names of its parameters in the order of the channels.
+// "all" is the group of all fixtures. Write "-" for a channel that is not used.
+
+Fixture front = universe 0 channel 1: dimmer red green blue
+Fixture left = universe 0 channel 5: dimmer red green blue
+Fixture right = universe 0 channel 9: dimmer red green blue
+Fixture back = universe 0 channel 13: red green blue
+
+Group sides = left right
+
+// Lights fade to black on STOP and at the end, holding on PAUSE. PANIC turns them off at once.
+Stop fade = 1 s
+
+// A cue is played by the time-object having its name in the alphabet. Levels go from 0 to 100. Their dates are
+// percentages of the duration of the object, or a time after its start (ms or s). They change linearly between two lines.
+// Before its first line, a parameter moves from the level it had.
+
+Cue sunrise
+0% back red 0 green 0 blue 20
+50% back red 80 green 10 blue 20
+100% back red 100 green 60 blue 10
+
+Cue sunset
+100% back red 0 green 0 blue 0, all dimmer 0
+
+// A flash keeps its speed at any tempo
+Cue flash
+0 ms front dimmer 100 red 100 green 100 blue 100
+250 ms front dimmer 0
+
+Cue leftside
+0% left dimmer 100 red 0 green 20 blue 100
+100% left dimmer 0
+
+Cue rightside
+0% right dimmer 100 red 100 green 0 blue 40
+100% right dimmer 0
+
+// The period is repeated until the end of the object
+Cue pulse repeat 500 ms
+0% sides dimmer 100 red 100 green 70 blue 0
+100% sides dimmer 0

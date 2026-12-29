@@ -1,0 +1,28 @@
+// Bol Processor BP3
+// Grammar saved as "-gr.lights". Date: 2026-12-29 12:23:05
+
+-se.lights
+-al.stage
+-li.stage
+
+
+// Music with lights (DMX512). The cues of "-li.stage" are time-objects written in fields of their own, so they follow the rhythm of the piece.
+// Lights are only controlled in real time (MIDI, Csound, SuperCollider or OSC). "stage.py" in folder "osc_resources" shows them without any lamp.
+
+ORD
+gram#1[1] S --> Dawn Dance Dusk
+
+
+-----
+
+ORD
+gram#2[1] Dawn --> {8, C3 _ G3 _ C4 E4 G4 C5, sunrise}
+gram#2[2] Dance --> Bar Bar Triplets
+gram#2[3] Dusk --> {8, C5 G4 E4 C4 G3 _ C3 _, sunset}
+
+
+-----
+
+ORD
+gram#3[1] Bar --> {4, C4 E4 G4 E4, flash - flash -, leftside rightside leftside rightside}
+gram#3[2] Triplets --> {4, C4 D4 E4 F4 G4 A4, flash flash flash flash flash flash, pulse}
