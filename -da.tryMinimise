@@ -1,11 +1,15 @@
 // Bol Processor BP3
-// Data saved as "-da.tryMinimise". Date: 2026-12-28 17:28:11
+// Data saved as "-da.tryMinimise". Date: 2026-12-30 13:44:21
 
 -se.tryMinimise
 -to.tryTunings
 
 
 // Clicking the "MINIMISE" button will add minimised polymetric structures to these examples. All of them can be minimised unless otherwise indicated. Then check that the item and its minimised version produce the same sounds and images. Click "Undo MINIMISE" to delete the minimised versions.
+
+
+// If the AI agent is active, asking “Explain how this data works” will show the process in a detailed and comprehensive way. You should also read:
+// https://bolprocessor.org/minimising-a-polymetric-structure/
 
 {2, C4 C4 --}
 
@@ -94,6 +98,7 @@ _tempo(3/2) {C4& {3, &C4 1 D4}}
 // This one has two solutions
 
 {C3 D3 E3, A5 5/4 B5 5/2 C5 5/4 D5}
+
 
 // solution #1 {C3 D3 E3, A5 _rest B5 5/2 C5 _rest D5}
 // solution #2 {C3 D3 E3, A5 5/4 B5 _rest C5 5/4 D5}
