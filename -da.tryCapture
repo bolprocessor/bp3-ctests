@@ -6,7 +6,7 @@
 // Explanations on the page https://bolprocessor.org/capture-midi-input/
 // After a capture, TRANSCRIBE TO POLYMETRIC NOTATION (below ANALYSE CAPTURED MIDI DATA) adds its transcription on top of this data
 
-// We use quantization = 100 ms to simplify timings in the capture. Don't forget to set the input filter to treat+pass NoteOn/NoteOff
+// Set the output format to real-time MIDI: nothing is captured in the other formats. Dates in the capture are rounded to the Time resolution of the settings (10 ms). Don't forget to set the input filter to treat+pass NoteOn/NoteOff
 
 // Input is only recorded during E4 F4 G4
 
