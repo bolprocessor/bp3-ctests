@@ -1,5 +1,5 @@
 // Bol Processor BP3
-// Grammar saved as "-gr.Visser5". Date: 2026-12-29 08:54:34
+// Grammar saved as "-gr.Visser5". Date: 2026-12-30 20:32:45
 
 // -gr.Visser5 by Harm Visser (April 1998). Play it in Csound or SuperCollider
 -se.Visser5
@@ -12,7 +12,7 @@
 
 ORD
 _mm(60.0000) _striated
-gram#1[1] S --> _ins(violin) _vel(80) _rndvel(20) {Melos1 Melos2 Melos3}
+gram#1[1] S --> _vel(80) _rndvel(20) {Melos1 Melos2 Melos3}
 gram#1[2] Melos1 --> {Mel1 Mel2 Mel3}
 gram#1[3] Melos2 --> _transpose(11) {Melos1}
 gram#1[4] Melos3 --> _transpose(5) {Melos1 - Melos2}
