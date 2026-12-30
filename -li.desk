@@ -1,4 +1,5 @@
 // Bol Processor BP3
+// Lights file saved as "-li.desk". Date: 2026-12-29 16:13:23 GMT
 // Lights: cues sent to a lighting desk (or a program such as QLC+) which has its own cues and lamps
 
 // "osc" lines are sent to the address typed in the settings of the line "Lights", below the MIDI ports.
