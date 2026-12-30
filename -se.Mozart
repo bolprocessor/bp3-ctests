@@ -1,5 +1,5 @@
 {
-    "header": "\/\/ Bol Processor BP3\n\/\/ Settings file saved as '-se.Mozart'. Date: 2026-12-18 13:19:35 13DecGMT",
+    "header": "\/\/ Bol Processor BP3\n\/\/ Settings file saved as '-se.Mozart'. Date: 2026-12-30 17:00:45 17DecGMT",
     "Quantization": {
         "name": "Quantization",
         "value": "10",
@@ -20,8 +20,8 @@
     },
     "MIDIsyncDelay": {
         "name": "Sync delay",
-        "value": "380",
-        "unit": "ms after wait (deft 380)",
+        "value": "0",
+        "unit": "ms after wait (deft 0)",
         "boolean": "0"
     },
     "Nature_of_time": {
@@ -186,10 +186,10 @@
         "unit": "in Bol Processor score output (may be very long)",
         "boolean": "1"
     },
-    "SplitLines": {
-        "name": "Add lines between items",
+    "WritePlayedNotes": {
+        "name": "Write notes as played",
         "value": "0",
-        "unit": "",
+        "unit": "in Bol Processor score output: _transpose(), _keyxpand() and serial tools (_retro, _rotate...) are applied, useless braces are removed and rests are made undetermined",
         "boolean": "1"
     },
     "CsoundTrace": {
@@ -496,11 +496,6 @@
         "name": "Max output file size",
         "value": "500",
         "unit": "MB (deft 500, at least 1). Work stops when a MIDI file, Csound score, event list, data or trace file reaches this size",
-        "boolean": "0"
-    },
-    "UrlToPush": {
-        "name": "url_to_push",
-        "value": "http:\/\/localhost\/bolprocessor\/php\/note_push.php",
         "boolean": "0"
     }
 }

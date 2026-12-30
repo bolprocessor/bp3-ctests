@@ -14,7 +14,7 @@
     },
     "MIDIsyncDelay": {
         "name": "Sync_delay",
-        "value": "380",
+        "value": "0",
         "unit": "ms after",
         "boolean": "0"
     },
