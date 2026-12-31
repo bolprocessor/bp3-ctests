@@ -1,0 +1,8 @@
+-sc.tryMe
+-sc.trySubscript
+-sc.checkall
++sc.checkall
+-sc.Ruwet
++sc.Ruwet
+-tb.tryTimePatterns
+-sy.Koto_2_DX7
